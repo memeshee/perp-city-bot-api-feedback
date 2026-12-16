@@ -1,0 +1,7 @@
+/markets                         total= 69 items= 69 keys=['has_more', 'items', 'limit', 'offset', 'total']
+/markets?has_liquidity=true      total= 31 items= 31 keys=['has_more', 'items', 'limit', 'offset', 'total']
+/markets?has_liquidity=false     total= 38 items= 38 keys=['has_more', 'items', 'limit', 'offset', 'total']
+has_liquidity=true but capacity_long=0 AND capacity_short=0: 3
+   MAGNETO 0x8a0b685eff47548ca33dc57dacec2391e3d9eef9 card_label= None
+   CHINA-PC 0xb4b5b7fdbe9bb6d8d71506745c72baf5de645dba card_label= CN POLR
+   IMI 0x1db64777f923ecde4f4a872485410ba2da969ccb card_label= None

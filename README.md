@@ -1,14 +1,51 @@
-# perp-city-bot-api-feedback
+# Perp City Bot API — feedback
 
-Field notes from integrating the Perp City Bot API (`https://bot-api.perp.city`,
-OpenAPI 3.1, v2.1.0) from an agent trading loop.
+Reproducible feedback for the **Perp City Bot API** (`https://bot-api.perp.city`,
+API v2.1.0, OpenAPI 3.1.0), collected while wiring an agent trading loop with a
+device-paired key. Seven one-file reports covering auth scopes, onboarding, and
+documentation.
 
-- `feedback.md` — onboarding and API issues found while wiring a bot key, with
-  suggestions (scope/trading-address errors, docs discoverability, market list
-  shape, health lag).
-- `client.py` — minimal stdlib client: markets, quote, open, close, positions,
-  executions. Read path verified against the live API.
+- Base URL: `https://bot-api.perp.city`
+- Docs: `/docs` (Swagger UI, JS-only) · spec: `/openapi.json` (250 KB)
+- Auth: `X-API-Key` header; key kinds `developer` and `agent`
+- App host: `https://perp.city` (`/developer`, `/authorize`)
+- Tested: 2026-12-16
 
-Status: read-only key (`scopes: ["read"]`, `trading_address: null`) — trading
-endpoints return 403 `insufficient_scope` until a trade-scoped key bound to a
-Privy smart wallet is minted at https://perp.city/developer.
+## Feedback items
+
+Each file in `feedback/` follows: title, severity, area, steps to reproduce,
+expected, actual, evidence, environment.
+
+| # | Item | Severity | Area |
+|---|---|---|---|
+| 001 | Developer key from `POST /auth/keys` has `read` scope only; `trade` cannot be selected | major | auth / docs |
+| 002 | A read-only key gets 409 `no_trading_address` from `/me/positions`, not 403 `insufficient_scope` | normal | API |
+| 003 | Device pairing is the only path to a trade key, is undocumented, and can succeed with `trading_address: null` | major | auth / docs |
+| 004 | `/docs` is a client-rendered shell and the JSON aliases 404; only `/openapi.json` is usable | normal | docs |
+| 005 | `/markets` list key is `items`, and `has_liquidity` is only discoverable in the OpenAPI JSON | normal | docs / API |
+| 006 | `has_liquidity=true` returns markets that cannot be filled in either direction | normal | API |
+| 007 | `/health` `lag_seconds` (36–37 s) is not explained, and `/markets` freshness is ambiguous | normal | docs |
+
+## Reproduce
+
+```bash
+cd tools
+python3 me.py          # scopes / trading_address for both saved key kinds
+python3 quote.py       # exact error from /trade/quote with the current key
+python3 markets.py     # envelope keys, has_liquidity filter, zero-capacity rows
+python3 docs.py        # which doc endpoints actually return content
+python3 health.py      # /health, /time, /height
+```
+
+`tools/client.py` is a minimal stdlib client (markets, quote, open, close,
+positions, executions). Captured output from the runs is in `tools/out/`.
+
+## Notes
+
+- Keys live outside the repo (`~/.hermes/keys/`); nothing here contains a secret.
+- The only flow that produced a key with `trade` scope is device pairing:
+  `POST /auth/device` → approve at `https://perp.city/authorize?code=...` →
+  `POST /auth/device/token`. It still needs a Privy account with a smart wallet
+  before trading calls stop returning 409.
+- Market set is novel (ELON-POSTS, MAGNETO, IRAN-PC, CHINA-PC, HOODREV,
+  PKMN-RWA, HORMUZ, NYCRT); nothing here is a complaint about the products.

@@ -1,0 +1,1 @@
+409 {"error":{"code":"no_trading_address","message":"This API key is not bound to a trading account with a delegated signer. Connect it from the app (/authorize) with an account that has a smart wallet."},"detail":"This API key is not bound to a trading account with a delegated signer. Connect it from t

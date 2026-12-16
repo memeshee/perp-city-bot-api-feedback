@@ -1,0 +1,3 @@
+/health {"status":"ok","lag_seconds":36}
+/time {"server_time":"2026-12-16T01:56:04.824990Z","server_time_ms":1797386164824}
+/height {"lag_seconds":37,"indexed_at":"2026-12-16T01:55:28.000000Z","observed_at":"2026-12-16T01:56:04.816028Z","indexed_block":533708858}

@@ -1,0 +1,2 @@
+perp-city-api-key: kind=developer scopes=['read'] trading_address=None privy_did=did:privy:cmxpgozle006w0hl9wlqxrtaj
+perp-city-api-key-trade: kind=agent scopes=['read', 'trade'] trading_address=None privy_did=did:privy:cmxpgozle006w0hl9wlqxrtaj
