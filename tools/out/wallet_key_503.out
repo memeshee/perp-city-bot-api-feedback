@@ -1,0 +1,8 @@
+POST /auth/wallet/challenge -> 200 {"message":"bot-api.perp.city wants you to mint a PerpCity Bot API key.\n\nAddress: 0x86e95581...","nonce":"...","expires_at":"2026-12-16T16:41:48Z"}
+POST /auth/wallet/keys (valid personal_sign signature) -> 503 {"detail":"Balance check unavailable; retry shortly."}
+attempt 0 23:40:06 503
+attempt 1 23:40:27 503
+attempt 2 23:40:48 503
+attempt 3 23:41:10 503
+... (11 attempts total, fresh challenge each time)
+eth_getBalance(0x86e95581e41946ed84956433a8a9c836bcba636c, latest) = 0.003598444778014269 ETH
