@@ -28,6 +28,7 @@ expected, actual, evidence, environment.
 | 008 | `POST /auth/wallet/keys` returns 503 `Balance check unavailable` after a valid signature | major | auth |
 | 009 | The path that actually binds a trading wallet (npm CLI login, Arbitrum gas) is not in the Bot API docs | normal | docs / auth |
 | 010 | Trade reverts surface as bare selectors (`MarginTooLow`, `PriceImpactTooHigh`); "≥$5 margin" is below the real bound; quote and executor disagree; per-market approval scope hidden | major | trading / errors / docs |
+| 011 | Approve screen: scrolled market checklist with no Select all ("11 of 20"); approved set not readable from `/me`; 409 doesn't list approved markets | normal | onboarding / UX / auth |
 
 ## Reproduce
 
