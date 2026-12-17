@@ -53,3 +53,21 @@ invisible afterwards.
 Quote matrix captured 2026-12-17 19:56 UTC with key `atlas-perp-cli2`
 (`/me`: trading_address `0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f`,
 trading_status `bound`, scopes `["read","trade"]`).
+
+## Follow-up (same day, third pairing attempt with `atlas-perp-cli3`)
+
+The owner reports the approve page **only renders 11 markets** — the remaining 9
+of the "20" cannot be ticked at all (there is no list row for them, not just a
+below-the-fold row). So "11 of 20" is not a selection count the user can ever
+raise: those 9 markets are displayed in the counter but not offered as choices.
+
+Which 9 are never selectable (quote matrix from the previous key, 2026-12-17):
+NYCRT, HORMUZ-SHIPS, PUMPREV, ELY-V022, IMI-V022 and the ticker-less rows —
+all older markets (created_at ~2026-11-04). The 11 that are offered are the
+newer listed markets. If the rule is "only markets on the current contract
+version can be traded by bot keys", the counter should read "11 bot-eligible
+of 20 listed" (or just hide the 9), and the docs should say so.
+
+Status: the page is displaying the correct subset it will accept, but the
+label "11 of 20" + a checklist implies all 20 are selectable. That wording is
+the bug.
