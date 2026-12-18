@@ -4,3 +4,571 @@
 {"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0026, "age_h": 0.1, "n": 292, "ts": 1797537397.136935}
 {"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0026, "age_h": 0.2, "n": 292, "ts": 1797537726.9685957}
 {"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0021, "age_h": 0.3, "n": 292, "ts": 1797538056.5767536}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0021, "age_h": 0.4, "n": 292, "ts": 1797538386.343917}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0021, "age_h": 0.4, "n": 292, "ts": 1797538421.4182732}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.51, "pnl_pct": -0.0021, "age_h": 0.5, "n": 292, "ts": 1797538724.145916}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.52, "pnl_pct": -0.0016, "age_h": 0.6, "n": 292, "ts": 1797539046.3226864}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.52, "pnl_pct": -0.0016, "age_h": 0.7, "n": 292, "ts": 1797539376.5456722}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.52, "pnl_pct": -0.0016, "age_h": 0.8, "n": 292, "ts": 1797539684.5137475}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.53, "pnl_pct": -0.0012, "age_h": 0.9, "n": 292, "ts": 1797540006.2301908}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.53, "pnl_pct": -0.0012, "age_h": 1.0, "n": 292, "ts": 1797540336.1229799}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.52, "pnl_pct": -0.001, "age_h": 1.0, "n": 293, "ts": 1797540644.581963}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.53, "pnl_pct": -0.001, "age_h": 1.1, "n": 292, "ts": 1797540966.4731438}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.53, "pnl_pct": -0.001, "age_h": 1.2, "n": 292, "ts": 1797541268.1765323}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0008, "age_h": 1.3, "n": 292, "ts": 1797541591.6471298}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0008, "age_h": 1.4, "n": 292, "ts": 1797541894.1768303}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0008, "age_h": 1.5, "n": 292, "ts": 1797542216.3822856}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0006, "age_h": 1.6, "n": 292, "ts": 1797542526.55665}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0006, "age_h": 1.7, "n": 292, "ts": 1797542856.4937923}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.54, "pnl_pct": -0.0006, "age_h": 1.7, "n": 292, "ts": 1797543186.569232}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.55, "pnl_pct": -0.0005, "age_h": 1.8, "n": 292, "ts": 1797543521.3806832}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.55, "pnl_pct": -0.0005, "age_h": 1.9, "n": 292, "ts": 1797543846.363831}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.55, "pnl_pct": -0.0005, "age_h": 2.0, "n": 292, "ts": 1797544176.7285047}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.56, "pnl_pct": -0.0004, "age_h": 2.1, "n": 292, "ts": 1797544506.6518707}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.56, "pnl_pct": -0.0004, "age_h": 2.2, "n": 292, "ts": 1797544807.605617}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.56, "pnl_pct": -0.0003, "age_h": 2.3, "n": 293, "ts": 1797545136.4449968}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.56, "pnl_pct": -0.0003, "age_h": 2.4, "n": 292, "ts": 1797545466.336123}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.56, "pnl_pct": -0.0003, "age_h": 2.5, "n": 292, "ts": 1797545796.3812814}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.57, "pnl_pct": -0.0002, "age_h": 2.6, "n": 292, "ts": 1797546126.0711389}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.57, "pnl_pct": -0.0002, "age_h": 2.7, "n": 292, "ts": 1797546456.5321336}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.57, "pnl_pct": -0.0002, "age_h": 2.7, "n": 292, "ts": 1797546786.4299066}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0002, "age_h": 2.8, "n": 292, "ts": 1797547117.4350028}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0002, "age_h": 2.9, "n": 292, "ts": 1797547446.529788}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0002, "age_h": 3.0, "n": 292, "ts": 1797547776.2012832}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0001, "age_h": 3.1, "n": 292, "ts": 1797548106.498373}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0001, "age_h": 3.2, "n": 292, "ts": 1797548434.9207609}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.58, "pnl_pct": -0.0001, "age_h": 3.3, "n": 293, "ts": 1797548734.9468234}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.59, "pnl_pct": -0.0001, "age_h": 3.4, "n": 292, "ts": 1797549056.245445}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.59, "pnl_pct": -0.0001, "age_h": 3.5, "n": 292, "ts": 1797549366.4441297}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 3.6, "n": 292, "ts": 1797549696.5058188}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 3.6, "n": 292, "ts": 1797550013.7752013}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 3.7, "n": 292, "ts": 1797550314.2171822}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 3.8, "n": 292, "ts": 1797550626.4825592}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 3.9, "n": 292, "ts": 1797550956.3908017}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.6, "pnl_pct": -0.0001, "age_h": 4.0, "n": 292, "ts": 1797551257.1978488}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.61, "pnl_pct": -0.0, "age_h": 4.1, "n": 292, "ts": 1797551586.1950424}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.61, "pnl_pct": -0.0, "age_h": 4.2, "n": 292, "ts": 1797551916.1243718}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.61, "pnl_pct": -0.0, "age_h": 4.3, "n": 292, "ts": 1797552246.4480166}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.62, "pnl_pct": -0.0, "age_h": 4.4, "n": 292, "ts": 1797552576.3846862}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.62, "pnl_pct": -0.0, "age_h": 4.4, "n": 292, "ts": 1797552906.3061447}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.62, "pnl_pct": -0.0, "age_h": 4.5, "n": 292, "ts": 1797553234.042919}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.62, "pnl_pct": -0.0, "age_h": 4.6, "n": 292, "ts": 1797553556.4012237}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.62, "pnl_pct": -0.0, "age_h": 4.7, "n": 292, "ts": 1797553866.6482346}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.63, "pnl_pct": -0.0, "age_h": 4.8, "n": 292, "ts": 1797554194.327263}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.63, "pnl_pct": -0.0, "age_h": 4.9, "n": 292, "ts": 1797554516.3378406}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.63, "pnl_pct": -0.0, "age_h": 5.0, "n": 292, "ts": 1797554826.5381703}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.64, "pnl_pct": -0.0, "age_h": 5.1, "n": 292, "ts": 1797555154.1122246}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.64, "pnl_pct": -0.0, "age_h": 5.2, "n": 292, "ts": 1797555476.7501843}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.64, "pnl_pct": -0.0, "age_h": 5.2, "n": 292, "ts": 1797555780.128727}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.3, "n": 292, "ts": 1797556087.0648887}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.4, "n": 292, "ts": 1797556391.8780904}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.5, "n": 292, "ts": 1797556716.1114352}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.6, "n": 292, "ts": 1797557046.4813397}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.7, "n": 292, "ts": 1797557376.4237657}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.65, "pnl_pct": -0.0, "age_h": 5.8, "n": 292, "ts": 1797557706.3637445}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.66, "pnl_pct": -0.0, "age_h": 5.9, "n": 292, "ts": 1797558034.226645}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.66, "pnl_pct": -0.0, "age_h": 6.0, "n": 292, "ts": 1797558356.4710534}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.66, "pnl_pct": -0.0, "age_h": 6.0, "n": 293, "ts": 1797558666.1067467}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.67, "pnl_pct": -0.0, "age_h": 6.1, "n": 292, "ts": 1797558994.5844393}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.67, "pnl_pct": -0.0, "age_h": 6.2, "n": 292, "ts": 1797559296.5776293}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.68, "pnl_pct": -0.0, "age_h": 6.3, "n": 292, "ts": 1797559598.2654443}
+{"event": "hold", "id": 37, "ticker": "HOODREV", "z": -0.68, "pnl_pct": -0.0, "age_h": 6.4, "n": 292, "ts": 1797559926.5786824}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.27", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-e70a5066-3854-412a-b39b-786fc51c6f63\"}", "z": 2.27, "pnl_pct": -0.0152, "ts": 1797560260.1298482}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.27", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-2f490bba-c5b1-4cbc-bf98-7e454a46c5a1\"}", "z": 2.27, "pnl_pct": -0.0139, "ts": 1797560561.6067598}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.27", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-19d56565-89e6-4203-beb3-056cb7db87fd\"}", "z": 2.27, "pnl_pct": -0.0127, "ts": 1797560861.6011093}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.25", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-3087ff34-333b-4c73-ba98-5315eb3e0357\"}", "z": 2.25, "pnl_pct": -0.333, "ts": 1797561177.7386312}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.25", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-ab1da6f0-98e9-41e7-8da8-22e0abe6aeee\"}", "z": 2.25, "pnl_pct": -0.3016, "ts": 1797561489.2419505}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.25", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-6c97071b-7504-4f7f-89b5-861dd5280bdf\"}", "z": 2.25, "pnl_pct": -0.3016, "ts": 1797561819.1856685}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.23", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-67952f7e-99ee-4e25-8a55-7d9a51243aa1\"}", "z": 2.23, "pnl_pct": -0.2656, "ts": 1797562149.9514377}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.23", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-22982427-a83c-46e3-9d82-dfd2fcb4c0ba\"}", "z": 2.23, "pnl_pct": -0.2656, "ts": 1797562479.5828528}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.23", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-e99aa02d-779d-4286-9e28-5c6298b68e4c\"}", "z": 2.23, "pnl_pct": -0.2153, "ts": 1797562809.315911}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.21", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-2ae022a8-5b7e-4e81-83ed-17d1430f6700\"}", "z": 2.21, "pnl_pct": -0.207, "ts": 1797563138.888688}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.21", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-424a5aa4-4b89-4592-82b8-59b9eda15cc0\"}", "z": 2.21, "pnl_pct": -0.207, "ts": 1797563469.8467686}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.20", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-dc123287-4033-40b8-b9b1-776aa916af5b\"}", "z": 2.2, "pnl_pct": -0.1616, "ts": 1797563797.2378306}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.20", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-cd0b35d9-6f7e-490f-aed8-129f95ccad12\"}", "z": 2.2, "pnl_pct": -0.1587, "ts": 1797564120.4386957}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.20", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-98929dae-a8d2-4de8-bb91-44f50e30c313\"}", "z": 2.2, "pnl_pct": -0.137, "ts": 1797564430.2416697}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.19", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-82198a23-033b-4eb2-a9f5-abb2d88e2c48\"}", "z": 2.19, "pnl_pct": -0.1481, "ts": 1797564758.0470204}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.19", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-ad6a12ae-7383-42b2-89ce-3fd49ebdf933\"}", "z": 2.19, "pnl_pct": -0.1481, "ts": 1797565079.682675}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.19", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-a3c9f0e2-5e59-4cdc-9544-5d8ad58f41bd\"}", "z": 2.19, "pnl_pct": -0.1481, "ts": 1797565389.9224343}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.17", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-57a2a953-d0c2-4a76-adc2-d39f29fbd133\"}", "z": 2.17, "pnl_pct": -0.1153, "ts": 1797565718.3324816}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.17", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-af51ef4b-7aa4-4272-b20a-b85866f32043\"}", "z": 2.17, "pnl_pct": -0.1153, "ts": 1797566038.7532642}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.17", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-254381a3-6544-4e73-9b0e-953fccc7c457\"}", "z": 2.17, "pnl_pct": -0.1193, "ts": 1797566350.3376439}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.16", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-09b3c413-9805-4b3f-91d2-26e363008ab6\"}", "z": 2.16, "pnl_pct": -0.1155, "ts": 1797566677.6127794}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.16", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-dd104dbe-0044-4c8c-8e57-79407b1cda29\"}", "z": 2.16, "pnl_pct": -0.1155, "ts": 1797566977.1659513}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.16", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-fb5be081-c691-4cd4-b691-9b4945999c88\"}", "z": 2.16, "pnl_pct": -0.1064, "ts": 1797567301.5075366}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.14", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-0111ed2f-68fa-4043-9099-9c971bb5b776\"}", "z": 2.14, "pnl_pct": -0.1031, "ts": 1797567609.8534858}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.14", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-2038253f-6654-4c76-99e9-440615bedebe\"}", "z": 2.14, "pnl_pct": -0.1031, "ts": 1797567939.3319852}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.14", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-bf4015c1-2126-49c6-9352-54f31796ae0e\"}", "z": 2.14, "pnl_pct": -0.0898, "ts": 1797568252.0261326}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.13", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-ed19c016-f591-41f9-af39-80c2423bfa63\"}", "z": 2.13, "pnl_pct": -0.087, "ts": 1797568554.3477514}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.13", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-a93c5114-1f56-4363-b9a3-5a39f759df0d\"}", "z": 2.13, "pnl_pct": -0.087, "ts": 1797568863.289541}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.11", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-fe63a14d-6b9f-43f7-bdf9-91cf79fe2cff\"}", "z": 2.11, "pnl_pct": -0.0711, "ts": 1797569169.9648669}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.12", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-7adfa616-40bb-43e5-af0d-a1d8f32562f1\"}", "z": 2.12, "pnl_pct": -0.0711, "ts": 1797569496.2201552}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.12", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-91e1c693-8f15-406c-ac96-fc271d6999b7\"}", "z": 2.12, "pnl_pct": -0.0711, "ts": 1797569821.2838347}
+{"event": "close", "id": 37, "ticker": "HOODREV", "why": "z-revert +2.10", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 138,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"position_id\": \"37\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:02:10.803741+00:00\",\n  \"created_at\": \"2026-12-18T05:02:08.891529+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"", "z": 2.1, "pnl_pct": -0.0588, "ts": 1797570131.021407}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.17, "n": 109, "ts": 1797570496.6996543}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.29, "n": 1000, "ts": 1797570498.1228342}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 127, "ts": 1797570498.902244}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.89, "n": 1000, "ts": 1797570500.462841}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.09, "n": 1000, "ts": 1797570502.7646956}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.1, "n": 293, "ts": 1797570503.701189}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.1, "n": 292, "ts": 1797570504.687794}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.48, "n": 877, "ts": 1797570506.7572732}
+{"event": "scan", "ticker": "ELY", "z": 0.49, "n": 876, "ts": 1797570508.398937}
+{"event": "scan", "ticker": "IMI", "z": 1.25, "n": 834, "ts": 1797570509.7874954}
+{"event": "open", "ticker": "HOODREV", "side": "long", "z": 2.1, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 139,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": true,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:08:34.228731+00:00\",\n  \"created_at\": \"2026-12-18T05:08:32.238646+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x8", "ts": 1797570514.4472392}
+{"event": "close", "id": 53, "ticker": "HOODREV", "why": "z-revert +2.10", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 140,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"position_id\": \"53\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:13:09.960752+00:00\",\n  \"created_at\": \"2026-12-18T05:13:08.283239+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"", "z": 2.1, "pnl_pct": -0.0495, "ts": 1797570790.200266}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.17, "n": 109, "ts": 1797571116.4815917}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.29, "n": 1000, "ts": 1797571118.6024394}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 127, "ts": 1797571119.419283}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.85, "n": 1000, "ts": 1797571121.529725}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.14, "n": 1000, "ts": 1797571123.095774}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.1, "n": 292, "ts": 1797571123.9718714}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.16, "n": 292, "ts": 1797571125.0738711}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.52, "n": 877, "ts": 1797571127.7458968}
+{"event": "scan", "ticker": "ELY", "z": 0.41, "n": 876, "ts": 1797571129.0696585}
+{"event": "scan", "ticker": "IMI", "z": 1.24, "n": 834, "ts": 1797571130.3762274}
+{"event": "open", "ticker": "HOODREV", "side": "long", "z": 2.09, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 141,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": true,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:18:54.744289+00:00\",\n  \"created_at\": \"2026-12-18T05:18:53.051082+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0xf", "ts": 1797571134.9524055}
+{"event": "close", "id": 54, "ticker": "HOODREV", "why": "z-revert +2.09", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 142,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"position_id\": \"54\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:24:11.300454+00:00\",\n  \"created_at\": \"2026-12-18T05:24:09.497470+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"", "z": 2.09, "pnl_pct": -0.042, "ts": 1797571451.503201}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.17, "n": 110, "ts": 1797571777.2785354}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.28, "n": 1000, "ts": 1797571779.4275541}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 128, "ts": 1797571780.36039}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.16, "n": 1000, "ts": 1797571783.6622593}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.1, "n": 293, "ts": 1797571784.7588654}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.16, "n": 292, "ts": 1797571785.5639136}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.51, "n": 877, "ts": 1797571787.872612}
+{"event": "scan", "ticker": "ELY", "z": 0.03, "n": 876, "ts": 1797571789.0598295}
+{"event": "scan", "ticker": "IMI", "z": 1.23, "n": 834, "ts": 1797571790.2870917}
+{"event": "open", "ticker": "HOODREV", "side": "long", "z": 2.09, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 143,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": true,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:29:54.236981+00:00\",\n  \"created_at\": \"2026-12-18T05:29:52.553610+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x2", "ts": 1797571794.438115}
+{"event": "close", "id": 55, "ticker": "HOODREV", "why": "z-revert +2.08", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 144,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"position_id\": \"55\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:34:42.837306+00:00\",\n  \"created_at\": \"2026-12-18T05:34:40.943093+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"", "z": 2.08, "pnl_pct": -0.0349, "ts": 1797572083.044498}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.17, "n": 111, "ts": 1797572406.4169426}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.28, "n": 1000, "ts": 1797572408.726127}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 129, "ts": 1797572409.5375488}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.94, "n": 1000, "ts": 1797572412.6166966}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.25, "n": 1000, "ts": 1797572414.1078537}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.82, "n": 293, "ts": 1797572415.177776}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.09, "n": 292, "ts": 1797572416.2198405}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.52, "n": 877, "ts": 1797572419.033553}
+{"event": "scan", "ticker": "ELY", "z": -0.19, "n": 876, "ts": 1797572420.9530241}
+{"event": "scan", "ticker": "IMI", "z": 1.22, "n": 834, "ts": 1797572422.8687978}
+{"event": "open", "ticker": "HOODREV", "side": "long", "z": 2.08, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 145,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": true,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T05:40:27.279203+00:00\",\n  \"created_at\": \"2026-12-18T05:40:25.659056+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x4", "ts": 1797572427.5265224}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.08", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-de4186a2-fb14-4787-bf03-4f1dcac119f4\"}", "z": 2.08, "pnl_pct": -0.0223, "ts": 1797572737.0106363}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.07", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-03569134-a57f-4ba8-9dba-f3f6e3eeae38\"}", "z": 2.07, "pnl_pct": -0.0211, "ts": 1797573060.3513904}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.07", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-63688a78-9877-48f3-87a0-55a9eb8ed430\"}", "z": 2.07, "pnl_pct": -0.0211, "ts": 1797573369.5872052}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.05", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-e6de87f5-109c-4fdf-90b8-4ea6423e28d6\"}", "z": 2.05, "pnl_pct": -0.0164, "ts": 1797573688.4075625}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.05", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-1ec5851a-f7d6-441c-9ad1-ecfcca1aee9f\"}", "z": 2.05, "pnl_pct": -0.0164, "ts": 1797573997.1502626}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.05", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-7e23bad2-561a-4de2-b354-1e4820694f76\"}", "z": 2.05, "pnl_pct": -0.0164, "ts": 1797574320.2934256}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.04", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-9705f356-9b48-4522-8d8b-5cee95847efa\"}", "z": 2.04, "pnl_pct": -0.0128, "ts": 1797574630.306574}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.04", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-4c86a64f-d980-4739-bd05-1eff615b39b2\"}", "z": 2.04, "pnl_pct": -0.0128, "ts": 1797574959.3875976}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.04", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-3303bd1e-7c91-42b0-85a3-74045df042ac\"}", "z": 2.04, "pnl_pct": -0.0128, "ts": 1797575282.7557254}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.03", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-3a53f740-373d-43c9-aead-62d7eb8ad025\"}", "z": 2.03, "pnl_pct": -0.0099, "ts": 1797575589.1471493}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.03", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-b044812e-7f17-43b4-b8d3-30a8b9bff45d\"}", "z": 2.03, "pnl_pct": -0.0099, "ts": 1797575919.1725223}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.03", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-e6f79850-6fca-4971-9942-d1e838a33512\"}", "z": 2.03, "pnl_pct": -0.0099, "ts": 1797576222.3748393}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.02", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-d7cee186-36e7-41e7-9e71-0ac7246f3ec5\"}", "z": 2.02, "pnl_pct": -0.0077, "ts": 1797576549.882132}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.02", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-86dc2719-e576-4532-ad5e-8a4e700911d0\"}", "z": 2.02, "pnl_pct": -0.0077, "ts": 1797576877.640505}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.02", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-d1883b14-627c-42df-adde-dc0dcb4a0981\"}", "z": 2.02, "pnl_pct": -0.0077, "ts": 1797577199.8287632}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.01", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-4da6ebd7-eefa-40f1-8415-452a053c9118\"}", "z": 2.01, "pnl_pct": -0.006, "ts": 1797577510.1720705}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.01", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-6207862c-4058-4eef-b9cd-da532f582c47\"}", "z": 2.01, "pnl_pct": -0.006, "ts": 1797577813.4764178}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +2.01", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-a26d0801-f553-4867-a0e6-74ef56d88b62\"}", "z": 2.01, "pnl_pct": -0.006, "ts": 1797578139.2982566}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +1.99", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Execution reverted with reason: UserOperation reverted during simulation with reason: 0xfb30d03a: UserOperation reverted during simulation with reason: 0xfb30d03a\",\"status\":502,\"idempotency_key\":\"cli-692c40c4-d81d-4f9b-a1d3-3f92c2dc35ba\"}", "z": 1.99, "pnl_pct": -0.0047, "ts": 1797578444.6663656}
+{"event": "close", "id": 56, "ticker": "HOODREV", "why": "z-revert +1.99", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 165,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n    \"position_id\": \"56\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:26:10.717219+00:00\",\n  \"created_at\": \"2026-12-18T07:26:09.150054+00:00\",\n  \"perp_address\": \"0x27594a63ab968e3c69d63d0ec28e993c39ffdfb9\",\n  \"trading_address\": \"", "z": 1.99, "pnl_pct": -0.0047, "ts": 1797578770.9159684}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.17, "n": 118, "ts": 1797579070.4539099}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.28, "n": 1000, "ts": 1797579072.0493946}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 136, "ts": 1797579072.9623964}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.9, "n": 1000, "ts": 1797579077.1795435}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.33, "n": 293, "ts": 1797579078.0842237}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.04, "n": 291, "ts": 1797579079.082048}
+{"event": "scan", "ticker": "HOODREV", "z": 1.98, "n": 293, "ts": 1797579080.1312234}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.34, "n": 877, "ts": 1797579082.0906081}
+{"event": "scan", "ticker": "ELY", "z": -0.36, "n": 876, "ts": 1797579083.3482757}
+{"event": "scan", "ticker": "IMI", "z": 1.12, "n": 832, "ts": 1797579085.0372918}
+{"event": "open", "ticker": "ELON-POSTS", "side": "long", "z": 2.65, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 166,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": true,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:31:28.678349+00:00\",\n  \"created_at\": \"2026-12-18T07:31:27.019476+00:00\",\n  \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0xd", "ts": 1797579088.851266}
+{"event": "close", "id": 47, "ticker": "ELON-POSTS", "why": "z-revert +2.52", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 167,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n    \"position_id\": \"47\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:36:41.022042+00:00\",\n  \"created_at\": \"2026-12-18T07:36:39.053959+00:00\",\n  \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n  \"trading_address\": \"", "z": 2.52, "pnl_pct": -0.0003, "ts": 1797579401.1814752}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 119, "ts": 1797579726.5575647}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 137, "ts": 1797579728.8147845}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.9, "n": 1000, "ts": 1797579732.138197}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.33, "n": 293, "ts": 1797579733.308525}
+{"event": "scan", "ticker": "CHINA-PC", "z": -0.04, "n": 292, "ts": 1797579734.3279822}
+{"event": "scan", "ticker": "HOODREV", "z": 1.98, "n": 292, "ts": 1797579735.3645291}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.48, "n": 877, "ts": 1797579737.2126997}
+{"event": "scan", "ticker": "ELY", "z": -0.44, "n": 876, "ts": 1797579738.5298789}
+{"event": "scan", "ticker": "IMI", "z": 1.11, "n": 830, "ts": 1797579739.6981108}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.91, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 168,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:42:23.600491+00:00\",\n  \"created_at\": \"2026-12-18T07:42:21.931631+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797579743.7443671}
+{"event": "close", "id": 29, "ticker": "TRUMP-POSTS", "why": "z-revert -2.87", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 169,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"29\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:47:41.563313+00:00\",\n  \"created_at\": \"2026-12-18T07:47:39.836956+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.87, "pnl_pct": -0.0002, "ts": 1797580061.7069304}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 120, "ts": 1797580386.9232187}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 138, "ts": 1797580390.341715}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.1, "n": 1000, "ts": 1797580394.869884}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.34, "n": 293, "ts": 1797580395.8153477}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.1, "n": 292, "ts": 1797580396.6304631}
+{"event": "scan", "ticker": "HOODREV", "z": 1.97, "n": 292, "ts": 1797580397.4408507}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.5, "n": 877, "ts": 1797580399.412076}
+{"event": "scan", "ticker": "ELY", "z": -0.46, "n": 876, "ts": 1797580401.1933293}
+{"event": "scan", "ticker": "IMI", "z": 1.1, "n": 830, "ts": 1797580402.395779}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.82, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 170,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:53:26.524186+00:00\",\n  \"created_at\": \"2026-12-18T07:53:24.594874+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797580407.1782064}
+{"event": "close", "id": 30, "ticker": "TRUMP-POSTS", "why": "z-revert -2.79", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 171,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"30\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T07:58:42.024803+00:00\",\n  \"created_at\": \"2026-12-18T07:58:40.103795+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.79, "pnl_pct": -0.0002, "ts": 1797580722.1595826}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 120, "ts": 1797581046.3697364}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 138, "ts": 1797581049.3378944}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.43, "n": 1000, "ts": 1797581053.4620755}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.34, "n": 292, "ts": 1797581054.3621058}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.17, "n": 292, "ts": 1797581055.384274}
+{"event": "scan", "ticker": "HOODREV", "z": 1.96, "n": 292, "ts": 1797581056.3264413}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.63, "n": 877, "ts": 1797581057.745777}
+{"event": "scan", "ticker": "ELY", "z": -0.42, "n": 876, "ts": 1797581059.5101516}
+{"event": "scan", "ticker": "IMI", "z": 1.09, "n": 832, "ts": 1797581060.6519382}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.75, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 172,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:04:24.535766+00:00\",\n  \"created_at\": \"2026-12-18T08:04:22.833600+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797581064.6711402}
+{"event": "close", "id": 31, "ticker": "TRUMP-POSTS", "why": "z-revert -2.72", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 173,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"31\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:09:43.306031+00:00\",\n  \"created_at\": \"2026-12-18T08:09:41.453388+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.72, "pnl_pct": -0.0002, "ts": 1797581383.4768832}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 121, "ts": 1797581706.5816922}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.09, "n": 139, "ts": 1797581709.5074537}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.57, "n": 1000, "ts": 1797581713.1955848}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.5, "n": 293, "ts": 1797581714.1918173}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.17, "n": 292, "ts": 1797581715.0126078}
+{"event": "scan", "ticker": "HOODREV", "z": 1.96, "n": 292, "ts": 1797581715.858487}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.61, "n": 877, "ts": 1797581717.6926816}
+{"event": "scan", "ticker": "ELY", "z": -0.41, "n": 876, "ts": 1797581718.9282222}
+{"event": "scan", "ticker": "IMI", "z": 1.08, "n": 832, "ts": 1797581720.0540872}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.68, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 174,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:15:24.723748+00:00\",\n  \"created_at\": \"2026-12-18T08:15:22.751864+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797581724.8416848}
+{"event": "close", "id": 32, "ticker": "TRUMP-POSTS", "why": "z-revert -2.65", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 175,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"32\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:20:39.378181+00:00\",\n  \"created_at\": \"2026-12-18T08:20:37.683765+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.65, "pnl_pct": -0.0002, "ts": 1797582039.6202445}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 122, "ts": 1797582358.216897}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 140, "ts": 1797582361.768463}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.95, "n": 1000, "ts": 1797582363.6357985}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.72, "n": 1000, "ts": 1797582366.1112072}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.5, "n": 293, "ts": 1797582367.3013809}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.18, "n": 292, "ts": 1797582368.4567971}
+{"event": "scan", "ticker": "HOODREV", "z": 1.95, "n": 292, "ts": 1797582369.5003967}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.58, "n": 877, "ts": 1797582371.528141}
+{"event": "scan", "ticker": "ELY", "z": -0.46, "n": 876, "ts": 1797582373.0414035}
+{"event": "scan", "ticker": "IMI", "z": 1.07, "n": 832, "ts": 1797582375.134249}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.62, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 176,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:26:19.184583+00:00\",\n  \"created_at\": \"2026-12-18T08:26:17.471161+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797582379.4894667}
+{"event": "close", "id": 33, "ticker": "TRUMP-POSTS", "why": "z-revert -2.59", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 177,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"33\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:31:11.441893+00:00\",\n  \"created_at\": \"2026-12-18T08:31:09.625808+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.59, "pnl_pct": -0.0002, "ts": 1797582671.6762686}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 122, "ts": 1797582994.2450554}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 140, "ts": 1797582997.2665234}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.7, "n": 1000, "ts": 1797582999.3317206}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.72, "n": 1000, "ts": 1797583000.8928237}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.36, "n": 293, "ts": 1797583001.814251}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.18, "n": 292, "ts": 1797583002.9399416}
+{"event": "scan", "ticker": "HOODREV", "z": 1.94, "n": 292, "ts": 1797583003.708388}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.56, "n": 877, "ts": 1797583004.9483824}
+{"event": "scan", "ticker": "ELY", "z": -0.49, "n": 876, "ts": 1797583006.8331873}
+{"event": "scan", "ticker": "IMI", "z": 1.06, "n": 832, "ts": 1797583008.1006732}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.56, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 178,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:36:53.648260+00:00\",\n  \"created_at\": \"2026-12-18T08:36:51.869549+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797583014.6165955}
+{"event": "close", "id": 34, "ticker": "TRUMP-POSTS", "why": "z-revert -2.54", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 179,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"34\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:42:01.660514+00:00\",\n  \"created_at\": \"2026-12-18T08:41:59.959908+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.54, "pnl_pct": -0.0002, "ts": 1797583321.9676735}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 123, "ts": 1797583626.5456045}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 141, "ts": 1797583628.7843902}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.63, "n": 1000, "ts": 1797583630.8415656}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.85, "n": 1000, "ts": 1797583632.8106146}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.37, "n": 292, "ts": 1797583633.8182147}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.19, "n": 291, "ts": 1797583634.8547325}
+{"event": "scan", "ticker": "HOODREV", "z": 1.93, "n": 292, "ts": 1797583635.9563422}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.48, "n": 877, "ts": 1797583637.7684474}
+{"event": "scan", "ticker": "ELY", "z": -0.51, "n": 876, "ts": 1797583639.671759}
+{"event": "scan", "ticker": "IMI", "z": 1.05, "n": 834, "ts": 1797583640.899534}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.51, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 180,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:47:25.503669+00:00\",\n  \"created_at\": \"2026-12-18T08:47:23.624530+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797583645.7949948}
+{"event": "close", "id": 35, "ticker": "TRUMP-POSTS", "why": "z-revert -2.48", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 181,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"35\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:52:39.615597+00:00\",\n  \"created_at\": \"2026-12-18T08:52:38.016979+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.48, "pnl_pct": -0.0002, "ts": 1797583959.8827357}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 124, "ts": 1797584276.9032044}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 142, "ts": 1797584280.003789}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.55, "n": 1000, "ts": 1797584281.4389114}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.37, "n": 293, "ts": 1797584283.910745}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.19, "n": 292, "ts": 1797584284.7639594}
+{"event": "scan", "ticker": "HOODREV", "z": 1.93, "n": 292, "ts": 1797584285.5960362}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.52, "n": 877, "ts": 1797584286.8068242}
+{"event": "scan", "ticker": "ELY", "z": -0.52, "n": 876, "ts": 1797584288.02667}
+{"event": "scan", "ticker": "IMI", "z": 1.04, "n": 834, "ts": 1797584289.7922745}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.46, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 182,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T08:58:13.618761+00:00\",\n  \"created_at\": \"2026-12-18T08:58:11.912073+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797584293.9189808}
+{"event": "close", "id": 36, "ticker": "TRUMP-POSTS", "why": "z-revert -3.14", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 183,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"36\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:03:11.885472+00:00\",\n  \"created_at\": \"2026-12-18T09:03:10.174827+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -3.14, "pnl_pct": -0.0002, "ts": 1797584592.217014}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 125, "ts": 1797584914.540783}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 143, "ts": 1797584917.4009135}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.47, "n": 1000, "ts": 1797584918.7430298}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.37, "n": 293, "ts": 1797584921.6344035}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.19, "n": 292, "ts": 1797584922.4569905}
+{"event": "scan", "ticker": "HOODREV", "z": 1.92, "n": 292, "ts": 1797584923.5347283}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.51, "n": 877, "ts": 1797584924.8361306}
+{"event": "scan", "ticker": "ELY", "z": -0.62, "n": 876, "ts": 1797584926.636689}
+{"event": "scan", "ticker": "IMI", "z": 1.03, "n": 834, "ts": 1797584928.2175093}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -3.08, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 184,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:08:54.297576+00:00\",\n  \"created_at\": \"2026-12-18T09:08:52.352964+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797584934.5511827}
+{"event": "close", "id": 37, "ticker": "TRUMP-POSTS", "why": "z-revert -3.03", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 185,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"37\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:14:11.152012+00:00\",\n  \"created_at\": \"2026-12-18T09:14:00.361039+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -3.03, "pnl_pct": -0.0001, "ts": 1797585251.4188316}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 125, "ts": 1797585547.0880694}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 143, "ts": 1797585549.5961351}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.32, "n": 1000, "ts": 1797585551.186992}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.38, "n": 292, "ts": 1797585553.916237}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.2, "n": 291, "ts": 1797585554.7945952}
+{"event": "scan", "ticker": "HOODREV", "z": 1.91, "n": 292, "ts": 1797585555.8221538}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.5, "n": 877, "ts": 1797585557.1835508}
+{"event": "scan", "ticker": "ELY", "z": -0.61, "n": 876, "ts": 1797585558.475474}
+{"event": "scan", "ticker": "IMI", "z": 1.02, "n": 834, "ts": 1797585560.374045}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.96, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 186,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:19:24.690868+00:00\",\n  \"created_at\": \"2026-12-18T09:19:22.947912+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797585564.9093528}
+{"event": "close", "id": 38, "ticker": "TRUMP-POSTS", "why": "z-revert -2.91", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 187,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"38\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:24:40.042988+00:00\",\n  \"created_at\": \"2026-12-18T09:24:38.154932+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.91, "pnl_pct": -0.0001, "ts": 1797585880.2735465}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 126, "ts": 1797586196.4249544}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 144, "ts": 1797586199.769087}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.26, "n": 1000, "ts": 1797586202.1312628}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.9, "n": 1000, "ts": 1797586204.3182554}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.38, "n": 293, "ts": 1797586205.378091}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.2, "n": 292, "ts": 1797586206.2194145}
+{"event": "scan", "ticker": "HOODREV", "z": 1.91, "n": 292, "ts": 1797586207.2542176}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.47, "n": 877, "ts": 1797586209.2198753}
+{"event": "scan", "ticker": "ELY", "z": -0.53, "n": 876, "ts": 1797586211.141159}
+{"event": "scan", "ticker": "IMI", "z": 1.01, "n": 834, "ts": 1797586213.0315528}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.86, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 188,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:30:16.981669+00:00\",\n  \"created_at\": \"2026-12-18T09:30:15.278806+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797586217.2089186}
+{"event": "close", "id": 39, "ticker": "TRUMP-POSTS", "why": "z-revert -2.81", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 189,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"39\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:35:11.532220+00:00\",\n  \"created_at\": \"2026-12-18T09:35:09.399651+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.81, "pnl_pct": -0.0001, "ts": 1797586511.7642128}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 127, "ts": 1797586834.3435366}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 145, "ts": 1797586838.5095136}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.2, "n": 1000, "ts": 1797586840.3608274}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.79, "n": 1000, "ts": 1797586842.3765483}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.39, "n": 293, "ts": 1797586843.4911478}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.27, "n": 292, "ts": 1797586844.5039546}
+{"event": "scan", "ticker": "HOODREV", "z": 1.9, "n": 292, "ts": 1797586845.5283844}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.47, "n": 877, "ts": 1797586847.683087}
+{"event": "scan", "ticker": "ELY", "z": -0.46, "n": 876, "ts": 1797586849.6395223}
+{"event": "scan", "ticker": "IMI", "z": 1.0, "n": 834, "ts": 1797586851.247218}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.76, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 190,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:40:56.197247+00:00\",\n  \"created_at\": \"2026-12-18T09:40:54.398280+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797586856.4327364}
+{"event": "close", "id": 40, "ticker": "TRUMP-POSTS", "why": "z-revert -2.72", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 191,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"40\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:46:02.328561+00:00\",\n  \"created_at\": \"2026-12-18T09:46:00.627422+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.72, "pnl_pct": -0.0002, "ts": 1797587162.5490313}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 127, "ts": 1797587466.7378452}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 145, "ts": 1797587469.6228871}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.14, "n": 1000, "ts": 1797587471.1854327}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.73, "n": 1000, "ts": 1797587473.247139}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.4, "n": 293, "ts": 1797587474.1628742}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.28, "n": 292, "ts": 1797587474.9851556}
+{"event": "scan", "ticker": "HOODREV", "z": 1.89, "n": 292, "ts": 1797587475.9727156}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.47, "n": 877, "ts": 1797587477.3821964}
+{"event": "scan", "ticker": "ELY", "z": -0.44, "n": 876, "ts": 1797587478.7399068}
+{"event": "scan", "ticker": "IMI", "z": 0.99, "n": 834, "ts": 1797587480.4957936}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.67, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 192,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:51:24.479960+00:00\",\n  \"created_at\": \"2026-12-18T09:51:22.843474+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797587484.6982117}
+{"event": "close", "id": 41, "ticker": "TRUMP-POSTS", "why": "z-revert -2.63", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 193,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"41\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T09:56:39.848920+00:00\",\n  \"created_at\": \"2026-12-18T09:56:38.174121+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.63, "pnl_pct": -0.0002, "ts": 1797587800.0764267}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 128, "ts": 1797588094.3558924}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 146, "ts": 1797588096.6655538}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.09, "n": 1000, "ts": 1797588098.3261063}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.76, "n": 1000, "ts": 1797588100.59074}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.4, "n": 292, "ts": 1797588101.585935}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.35, "n": 292, "ts": 1797588102.45503}
+{"event": "scan", "ticker": "HOODREV", "z": 1.87, "n": 293, "ts": 1797588103.3755255}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 877, "ts": 1797588104.8729017}
+{"event": "scan", "ticker": "ELY", "z": -0.42, "n": 876, "ts": 1797588106.2189243}
+{"event": "scan", "ticker": "IMI", "z": 0.99, "n": 834, "ts": 1797588108.1214526}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.6, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 194,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:01:52.499799+00:00\",\n  \"created_at\": \"2026-12-18T10:01:50.542598+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797588112.7148368}
+{"event": "close", "id": 42, "ticker": "TRUMP-POSTS", "why": "z-revert -2.56", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 195,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"42\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:07:02.296436+00:00\",\n  \"created_at\": \"2026-12-18T10:07:00.225136+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.56, "pnl_pct": -0.0002, "ts": 1797588422.5117335}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 129, "ts": 1797588726.7885058}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 147, "ts": 1797588729.1313832}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 1.03, "n": 1000, "ts": 1797588731.011874}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.83, "n": 1000, "ts": 1797588732.657652}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.4, "n": 293, "ts": 1797588733.5345123}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.35, "n": 292, "ts": 1797588734.3684063}
+{"event": "scan", "ticker": "HOODREV", "z": 1.88, "n": 292, "ts": 1797588735.1724079}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.36, "n": 877, "ts": 1797588736.5572903}
+{"event": "scan", "ticker": "ELY", "z": -0.39, "n": 876, "ts": 1797588738.244742}
+{"event": "scan", "ticker": "IMI", "z": 0.98, "n": 834, "ts": 1797588740.0875382}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.52, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 196,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:12:24.451058+00:00\",\n  \"created_at\": \"2026-12-18T10:12:22.776211+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797588744.7098315}
+{"event": "close", "id": 43, "ticker": "TRUMP-POSTS", "why": "z-revert -2.49", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 197,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"43\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:17:41.785228+00:00\",\n  \"created_at\": \"2026-12-18T10:17:39.823143+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.49, "pnl_pct": -0.0001, "ts": 1797589061.9983358}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 130, "ts": 1797589386.841465}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 148, "ts": 1797589389.233364}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.97, "n": 1000, "ts": 1797589390.9679086}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.77, "n": 1000, "ts": 1797589392.6661806}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.56, "n": 293, "ts": 1797589393.4963365}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.43, "n": 292, "ts": 1797589394.5501356}
+{"event": "scan", "ticker": "HOODREV", "z": 1.87, "n": 292, "ts": 1797589395.437507}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 877, "ts": 1797589397.2895362}
+{"event": "scan", "ticker": "ELY", "z": -0.39, "n": 876, "ts": 1797589398.6153705}
+{"event": "scan", "ticker": "IMI", "z": 0.96, "n": 834, "ts": 1797589400.3858862}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.45, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 198,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:23:24.356547+00:00\",\n  \"created_at\": \"2026-12-18T10:23:22.674549+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797589404.5692322}
+{"event": "close", "id": 44, "ticker": "TRUMP-POSTS", "why": "z-revert -2.42", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 199,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"44\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:28:38.956260+00:00\",\n  \"created_at\": \"2026-12-18T10:28:37.120188+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.42, "pnl_pct": -0.0001, "ts": 1797589719.174657}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 130, "ts": 1797590036.4842708}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 148, "ts": 1797590039.5133965}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.92, "n": 1000, "ts": 1797590041.4564366}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.76, "n": 1000, "ts": 1797590043.0317671}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.57, "n": 292, "ts": 1797590044.0148215}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.43, "n": 291, "ts": 1797590044.8198712}
+{"event": "scan", "ticker": "HOODREV", "z": 1.86, "n": 292, "ts": 1797590045.8283474}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.33, "n": 877, "ts": 1797590047.5687282}
+{"event": "scan", "ticker": "ELY", "z": -0.64, "n": 876, "ts": 1797590049.2152402}
+{"event": "scan", "ticker": "IMI", "z": 0.95, "n": 834, "ts": 1797590050.9440165}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.39, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 200,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:34:15.790765+00:00\",\n  \"created_at\": \"2026-12-18T10:34:13.792024+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797590056.0536127}
+{"event": "close", "id": 45, "ticker": "TRUMP-POSTS", "why": "z-revert -2.36", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 201,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"45\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:39:11.451583+00:00\",\n  \"created_at\": \"2026-12-18T10:39:09.680317+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.36, "pnl_pct": -0.0001, "ts": 1797590351.6805115}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 131, "ts": 1797590674.2273915}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 149, "ts": 1797590676.5806751}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.87, "n": 1000, "ts": 1797590678.8419254}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.78, "n": 1000, "ts": 1797590680.5789785}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.57, "n": 293, "ts": 1797590681.5097613}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.43, "n": 292, "ts": 1797590682.5330925}
+{"event": "scan", "ticker": "HOODREV", "z": 1.86, "n": 292, "ts": 1797590683.4811563}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.32, "n": 877, "ts": 1797590684.9825664}
+{"event": "scan", "ticker": "ELY", "z": -0.68, "n": 876, "ts": 1797590686.7392924}
+{"event": "scan", "ticker": "IMI", "z": 0.94, "n": 834, "ts": 1797590688.3871033}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.33, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 202,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:44:52.755774+00:00\",\n  \"created_at\": \"2026-12-18T10:44:50.550852+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797590692.979269}
+{"event": "close", "id": 46, "ticker": "TRUMP-POSTS", "why": "z-revert -2.31", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 203,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"46\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:50:01.946676+00:00\",\n  \"created_at\": \"2026-12-18T10:50:00.264861+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.31, "pnl_pct": -0.0001, "ts": 1797591002.1825593}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 132, "ts": 1797591306.8537934}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 150, "ts": 1797591309.3125162}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.82, "n": 1000, "ts": 1797591311.5061402}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.81, "n": 1000, "ts": 1797591313.2089934}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.43, "n": 293, "ts": 1797591314.4316857}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.44, "n": 292, "ts": 1797591315.45825}
+{"event": "scan", "ticker": "HOODREV", "z": 1.85, "n": 292, "ts": 1797591316.4679704}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.33, "n": 877, "ts": 1797591317.8687317}
+{"event": "scan", "ticker": "ELY", "z": -0.65, "n": 876, "ts": 1797591319.6301115}
+{"event": "scan", "ticker": "IMI", "z": 0.93, "n": 834, "ts": 1797591321.3075662}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.28, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 204,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T10:55:25.821688+00:00\",\n  \"created_at\": \"2026-12-18T10:55:24.063359+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797591326.034783}
+{"event": "close", "id": 47, "ticker": "TRUMP-POSTS", "why": "z-revert -2.25", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 205,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"47\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:00:38.621772+00:00\",\n  \"created_at\": \"2026-12-18T11:00:37.161030+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.25, "pnl_pct": -0.0001, "ts": 1797591638.8867893}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 132, "ts": 1797591956.8340278}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 150, "ts": 1797591959.7888603}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.77, "n": 1000, "ts": 1797591961.4856396}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.88, "n": 1000, "ts": 1797591963.8484979}
+{"event": "scan", "ticker": "IRAN-PC", "z": -0.28, "n": 293, "ts": 1797591964.662707}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.45, "n": 292, "ts": 1797591965.581046}
+{"event": "scan", "ticker": "HOODREV", "z": 1.84, "n": 292, "ts": 1797591966.3818426}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 877, "ts": 1797591967.6888673}
+{"event": "scan", "ticker": "ELY", "z": -0.67, "n": 876, "ts": 1797591969.098231}
+{"event": "scan", "ticker": "IMI", "z": 0.93, "n": 834, "ts": 1797591970.4701583}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.23, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 206,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:06:16.096551+00:00\",\n  \"created_at\": \"2026-12-18T11:06:14.416211+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797591976.280863}
+{"event": "close", "id": 48, "ticker": "TRUMP-POSTS", "why": "z-revert -2.20", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 207,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"48\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:11:11.149291+00:00\",\n  \"created_at\": \"2026-12-18T11:11:09.765322+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.2, "pnl_pct": -0.0001, "ts": 1797592271.359086}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.16, "n": 133, "ts": 1797592639.862493}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 151, "ts": 1797592642.7998376}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.67, "n": 1000, "ts": 1797592644.5936365}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.98, "n": 1000, "ts": 1797592646.6164806}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.17, "n": 293, "ts": 1797592647.6525326}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.45, "n": 291, "ts": 1797592648.6464717}
+{"event": "scan", "ticker": "HOODREV", "z": 1.83, "n": 292, "ts": 1797592649.6705666}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.42, "n": 877, "ts": 1797592651.6336534}
+{"event": "scan", "ticker": "ELY", "z": -0.72, "n": 876, "ts": 1797592653.4642677}
+{"event": "scan", "ticker": "IMI", "z": 0.92, "n": 834, "ts": 1797592655.3496833}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.18, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 208,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:17:39.736008+00:00\",\n  \"created_at\": \"2026-12-18T11:17:38.122839+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797592659.9179864}
+{"event": "close", "id": 49, "ticker": "TRUMP-POSTS", "why": "z-revert -2.16", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 209,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"49\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:21:39.704776+00:00\",\n  \"created_at\": \"2026-12-18T11:21:38.039980+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.16, "pnl_pct": -0.0001, "ts": 1797592899.950671}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 134, "ts": 1797593216.8355837}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 152, "ts": 1797593221.1095102}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.56, "n": 1000, "ts": 1797593223.1539237}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.85, "n": 1000, "ts": 1797593225.2553403}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.17, "n": 293, "ts": 1797593226.2312315}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.45, "n": 292, "ts": 1797593227.3164997}
+{"event": "scan", "ticker": "HOODREV", "z": 1.83, "n": 292, "ts": 1797593228.3343391}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.38, "n": 877, "ts": 1797593230.2020261}
+{"event": "scan", "ticker": "ELY", "z": -0.74, "n": 876, "ts": 1797593231.9746594}
+{"event": "scan", "ticker": "IMI", "z": 0.91, "n": 834, "ts": 1797593233.658444}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.14, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 210,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:27:18.080820+00:00\",\n  \"created_at\": \"2026-12-18T11:27:16.220693+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797593238.3269567}
+{"event": "close", "id": 50, "ticker": "TRUMP-POSTS", "why": "z-revert -2.12", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 211,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"50\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:32:12.098303+00:00\",\n  \"created_at\": \"2026-12-18T11:32:10.184016+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.12, "pnl_pct": -0.0001, "ts": 1797593532.2906837}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 134, "ts": 1797593841.655808}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 152, "ts": 1797593844.4312038}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.51, "n": 1000, "ts": 1797593846.290869}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.93, "n": 1000, "ts": 1797593848.3960075}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.64, "n": 293, "ts": 1797593849.4180994}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.46, "n": 292, "ts": 1797593850.371007}
+{"event": "scan", "ticker": "HOODREV", "z": 1.82, "n": 292, "ts": 1797593851.4969463}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.38, "n": 877, "ts": 1797593853.4810634}
+{"event": "scan", "ticker": "ELY", "z": -0.73, "n": 876, "ts": 1797593855.3084288}
+{"event": "scan", "ticker": "IMI", "z": 0.9, "n": 834, "ts": 1797593856.9054992}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.1, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 212,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:37:41.397889+00:00\",\n  \"created_at\": \"2026-12-18T11:37:39.470915+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797593861.5980968}
+{"event": "close", "id": 51, "ticker": "TRUMP-POSTS", "why": "z-revert -2.08", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 213,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"51\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:42:40.996948+00:00\",\n  \"created_at\": \"2026-12-18T11:42:39.048984+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.08, "pnl_pct": -0.0001, "ts": 1797594161.2379012}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 135, "ts": 1797594476.6585493}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 153, "ts": 1797594479.8377936}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.47, "n": 1000, "ts": 1797594481.9407885}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.84, "n": 1000, "ts": 1797594484.0552597}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.63, "n": 292, "ts": 1797594485.152371}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.47, "n": 291, "ts": 1797594486.0740201}
+{"event": "scan", "ticker": "HOODREV", "z": 1.81, "n": 292, "ts": 1797594487.0527885}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 877, "ts": 1797594488.6814606}
+{"event": "scan", "ticker": "ELY", "z": -0.77, "n": 876, "ts": 1797594490.575841}
+{"event": "scan", "ticker": "IMI", "z": 0.89, "n": 833, "ts": 1797594492.3597195}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.06, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 214,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:48:17.101022+00:00\",\n  \"created_at\": \"2026-12-18T11:48:15.050388+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797594497.3027127}
+{"event": "close", "id": 52, "ticker": "TRUMP-POSTS", "why": "z-revert -2.04", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 215,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"52\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:53:11.842162+00:00\",\n  \"created_at\": \"2026-12-18T11:53:10.210763+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.04, "pnl_pct": -0.0001, "ts": 1797594792.0428865}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 136, "ts": 1797595116.7568302}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 154, "ts": 1797595119.5065114}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.41, "n": 1000, "ts": 1797595121.2455263}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.45, "n": 1000, "ts": 1797595123.1767828}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.63, "n": 293, "ts": 1797595124.2228875}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.46, "n": 292, "ts": 1797595125.2992177}
+{"event": "scan", "ticker": "HOODREV", "z": 1.81, "n": 292, "ts": 1797595126.5303981}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.35, "n": 877, "ts": 1797595128.3764846}
+{"event": "scan", "ticker": "ELY", "z": -0.75, "n": 876, "ts": 1797595130.1986704}
+{"event": "scan", "ticker": "IMI", "z": 0.88, "n": 834, "ts": 1797595132.006331}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.02, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 216,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T11:58:56.480518+00:00\",\n  \"created_at\": \"2026-12-18T11:58:54.744531+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797595136.681655}
+{"event": "close", "id": 53, "ticker": "TRUMP-POSTS", "why": "z-revert -2.00", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 217,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"53\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T12:04:12.153704+00:00\",\n  \"created_at\": \"2026-12-18T12:04:10.517676+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": -2.0, "pnl_pct": -0.0001, "ts": 1797595452.4022453}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 137, "ts": 1797595776.9275281}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.98, "n": 1000, "ts": 1797595779.2018974}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 155, "ts": 1797595779.9922576}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.37, "n": 1000, "ts": 1797595781.9034965}
+{"event": "scan", "ticker": "MAGNETO", "z": -1.1, "n": 1000, "ts": 1797595783.8352752}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.94, "n": 293, "ts": 1797595784.84192}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.47, "n": 292, "ts": 1797595785.9298232}
+{"event": "scan", "ticker": "HOODREV", "z": 1.8, "n": 292, "ts": 1797595786.9386559}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.36, "n": 877, "ts": 1797595788.7408586}
+{"event": "scan", "ticker": "ELY", "z": -0.73, "n": 876, "ts": 1797595790.5242925}
+{"event": "scan", "ticker": "IMI", "z": 0.87, "n": 834, "ts": 1797595792.071333}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797595792.0715816}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 137, "ts": 1797596106.7837641}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.96, "n": 1000, "ts": 1797596108.9794288}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 155, "ts": 1797596109.8311708}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.34, "n": 1000, "ts": 1797596111.9809015}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.83, "n": 1000, "ts": 1797596114.113127}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.94, "n": 293, "ts": 1797596115.0853674}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.47, "n": 292, "ts": 1797596116.06551}
+{"event": "scan", "ticker": "HOODREV", "z": 1.8, "n": 292, "ts": 1797596117.100883}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.33, "n": 877, "ts": 1797596118.8658228}
+{"event": "scan", "ticker": "ELY", "z": -0.72, "n": 876, "ts": 1797596120.5288947}
+{"event": "scan", "ticker": "IMI", "z": 0.86, "n": 834, "ts": 1797596122.3527346}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797596122.3529868}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 137, "ts": 1797596415.569666}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.95, "n": 1000, "ts": 1797596417.467926}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 155, "ts": 1797596418.3024156}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.32, "n": 1000, "ts": 1797596420.384059}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.7, "n": 1000, "ts": 1797596422.2172265}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797596423.2314692}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797596424.2432485}
+{"event": "scan", "ticker": "HOODREV", "z": 1.79, "n": 292, "ts": 1797596425.2234788}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.31, "n": 877, "ts": 1797596427.0031369}
+{"event": "scan", "ticker": "ELY", "z": -0.71, "n": 876, "ts": 1797596428.927903}
+{"event": "scan", "ticker": "IMI", "z": 0.86, "n": 834, "ts": 1797596430.6637685}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797596430.664011}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 138, "ts": 1797596735.468032}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.93, "n": 1000, "ts": 1797596737.6876838}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 156, "ts": 1797596739.2116578}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.3, "n": 1000, "ts": 1797596741.1858363}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.69, "n": 1000, "ts": 1797596743.0341778}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797596744.0967464}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797596745.086127}
+{"event": "scan", "ticker": "HOODREV", "z": 1.79, "n": 292, "ts": 1797596746.1087441}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.31, "n": 877, "ts": 1797596747.8111367}
+{"event": "scan", "ticker": "ELY", "z": -0.64, "n": 876, "ts": 1797596749.7226076}
+{"event": "scan", "ticker": "IMI", "z": 0.85, "n": 834, "ts": 1797596751.5471692}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797596751.5474446}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 138, "ts": 1797597038.7941144}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.92, "n": 1000, "ts": 1797597040.8419657}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 156, "ts": 1797597041.5929801}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.27, "n": 1000, "ts": 1797597043.6435184}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.69, "n": 1000, "ts": 1797597045.836547}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797597046.8106127}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797597047.7426002}
+{"event": "scan", "ticker": "HOODREV", "z": 1.79, "n": 292, "ts": 1797597048.6876671}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.26, "n": 877, "ts": 1797597050.3527257}
+{"event": "scan", "ticker": "ELY", "z": -0.63, "n": 876, "ts": 1797597052.1767619}
+{"event": "scan", "ticker": "IMI", "z": 0.85, "n": 834, "ts": 1797597054.0533307}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797597054.0535865}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 138, "ts": 1797597366.5498133}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.9, "n": 1000, "ts": 1797597368.6268258}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 156, "ts": 1797597369.39066}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.25, "n": 1000, "ts": 1797597371.2934053}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.61, "n": 1000, "ts": 1797597373.146961}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797597374.1909482}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797597375.1238751}
+{"event": "scan", "ticker": "HOODREV", "z": 1.78, "n": 292, "ts": 1797597376.1527562}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.25, "n": 877, "ts": 1797597377.9657845}
+{"event": "scan", "ticker": "ELY", "z": -0.62, "n": 876, "ts": 1797597379.796251}
+{"event": "scan", "ticker": "IMI", "z": 0.85, "n": 834, "ts": 1797597381.4824433}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797597381.4826949}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 139, "ts": 1797597696.6562874}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.88, "n": 1000, "ts": 1797597698.833921}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 157, "ts": 1797597699.62746}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.23, "n": 1000, "ts": 1797597701.9020762}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.62, "n": 1000, "ts": 1797597703.7720888}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797597704.8096488}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797597705.8743713}
+{"event": "scan", "ticker": "HOODREV", "z": 1.78, "n": 292, "ts": 1797597706.791193}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.24, "n": 877, "ts": 1797597708.445606}
+{"event": "scan", "ticker": "ELY", "z": -0.68, "n": 876, "ts": 1797597710.0962114}
+{"event": "scan", "ticker": "IMI", "z": 0.84, "n": 834, "ts": 1797597711.9697285}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797597711.969973}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 139, "ts": 1797597757.8994584}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.88, "n": 1000, "ts": 1797597760.0031352}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 157, "ts": 1797597760.9281769}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.22, "n": 1000, "ts": 1797597762.731573}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.63, "n": 1000, "ts": 1797597764.6114018}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.77, "n": 293, "ts": 1797597765.644883}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.48, "n": 292, "ts": 1797597766.6642773}
+{"event": "scan", "ticker": "HOODREV", "z": 1.78, "n": 292, "ts": 1797597767.724908}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.24, "n": 877, "ts": 1797597769.4556284}
+{"event": "scan", "ticker": "ELY", "z": -0.68, "n": 876, "ts": 1797597771.3837175}
+{"event": "scan", "ticker": "IMI", "z": 0.84, "n": 834, "ts": 1797597773.1387312}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797597773.138982}

@@ -109,6 +109,20 @@ def log(rec: dict):
         f.write(json.dumps(rec) + "\n")
 
 
+COOLDOWN_S = 30 * 60
+
+
+def load_cooldown() -> dict:
+    try:
+        return json.load(open(os.path.join(STATE_DIR, "perp_cooldown.json")))
+    except Exception:
+        return {}
+
+
+def save_cooldown(d: dict):
+    json.dump(d, open(os.path.join(STATE_DIR, "perp_cooldown.json"), "w"))
+
+
 def approved_markets(key: str) -> list[str]:
     """Quote each liquid market once; the ones the key may trade are cached."""
     cache = os.path.join(STATE_DIR, "approved_markets.json")
@@ -177,9 +191,9 @@ def main() -> int:
             pnl_pct = (mark / entry - 1) * (1 if is_long else -1)
             age_h = (time.time() - float(p.get("open_timestamp") or time.time())) / 3600
             why = None
-            if is_long and z >= EXIT_Z:
+            if is_long and z <= EXIT_Z:
                 why = f"z-revert {z:+.2f}"
-            elif (not is_long) and z <= -EXIT_Z:
+            elif (not is_long) and z >= -EXIT_Z:
                 why = f"z-revert {z:+.2f}"
             elif pnl_pct <= -SL_PCT:
                 why = f"stop {pnl_pct*100:+.1f}%"
@@ -192,6 +206,8 @@ def main() -> int:
                     rc, out = cli("close", "--market", ticker, "--position", str(p.get("id")), "--slippage", str(SLIPPAGE), "--json")
                     log({"event": "close", "id": p.get("id"), "ticker": ticker, "why": why, "rc": rc,
                          "out": out[:400], "z": round(z, 2), "pnl_pct": round(pnl_pct, 4)})
+                    if rc == 0:
+                        cd = load_cooldown(); cd[ticker] = time.time(); save_cooldown(cd)
             else:
                 log({"event": "hold", "id": p.get("id"), "ticker": ticker, "z": round(z, 2),
                      "pnl_pct": round(pnl_pct, 4), "age_h": round(age_h, 1), "n": n})
@@ -206,8 +222,12 @@ def main() -> int:
     approved = approved_markets(key)
     mk = {m["ticker"]: m for m in api_get("/markets?has_liquidity=true&limit=100", key)["items"]}
     best = None
+    cool = load_cooldown()
     for t in approved:
         if t not in mk:
+            continue
+        if time.time() - float(cool.get(t, 0)) < COOLDOWN_S:
+            log({"event": "cooldown", "ticker": t, "age_min": round((time.time() - cool[t]) / 60, 1)})
             continue
         z, idx, n = zscore(t, key)
         if abs(z) < ENTRY_Z:

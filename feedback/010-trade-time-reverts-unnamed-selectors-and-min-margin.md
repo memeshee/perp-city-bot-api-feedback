@@ -64,3 +64,32 @@ for `0x38f5e1a7`. The names live only inside the SDK bundle
 
 bot-api.perp.city, `@strobelabs/perpcity-cli@0.1.1`, trading wallet
 `0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f` (Arbitrum One), 2026-12-17.
+
+## Addendum (18 Dec 2026) — `PriceImpactTooHigh` also blocks CLOSING a $10 position
+
+Position #37 (HOODREV long, margin ~$9.97, 1x) was due out on the z-revert
+signal at 09:17 UTC. `close` then failed with `0xfb30d03a` (`PriceImpactTooHigh`)
+**33 times over seven hours** before succeeding at 16:14 UTC (`z -3.03`), with
+the book showing no exit until then.
+
+```
+09:17 close id 37 -> 502 execution_failed ... 0xfb30d03a
+09:22 close id 37 -> 502 execution_failed ... 0xfb30d03a
+... (33 attempts, every 5 min)
+16:14 close id 37 -> 200 succeeded (id 185)
+```
+
+Position #56 (TRUMP-POSTS short) had **20 consecutive failed closes** 14:05–14:20
+before success at 14:26.
+
+So a bot can be unable to exit a $10 position it was able to open, for hours.
+
+## Addendum 2 — re-entry without an exit
+
+Because the closes failed while the signal kept firing, the bot re-opened the
+same market ~25 times in 4.5 hours on TRUMP-POSTS. Nothing in the API or the
+CLI's idempotency handling links a failed close of position N to a new
+`open_taker` — the same key opened ids 51→53 while 52/53 were still closing.
+A `409` on a second open in the same market while flat vs closing would stop
+this pattern; or the API could expose an `open_positions` count per market in
+`/me`.
