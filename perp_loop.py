@@ -4,18 +4,21 @@
 Runs every 5 min (systemd timer). Universe: the markets this key is approved
 for (discovered via quote; cached in state/approved_markets.json).
 
-Signal: z-band continuation on the market's own index history (15-min chain
-samples, 72h window) — same mechanism as the Bytex community strategy:
-  long  when z >= +2.0, short when z <= -2.0 (with the trade direction the
-        stretch points to), exit when z reverts to within 0.3 of zero.
-Risk: stop -20% on the position (1x leverage), time stop 24h.
-Shared regime: reads ~/arcus-terminal/state/vibe.json. Broad RISK-OFF
-(score < 0.30) only allows SHORT signals; RISK-ON (> 0.70) only LONG; NEUTRAL
-allows both. Mode is size-only scaling elsewhere in the bot; here the account
-is too small to size below the exchange's own minimum margin ($10), so the
-regime acts as a direction filter instead.
+Signal: z-band continuation on the market's own index history, 72h window,
+resampled to 15-min buckets (so 1-min and 15-min feeds give the same z):
+  long  when z >= +2.0, short when z <= -2.0 (trade WITH the stretch),
+  exit when z reverts to within 0.3 of zero.
+Risk: stop -20% price move, time stop 24h, z-exit only after 90s held.
+Shared regime: reads ~/arcus-terminal/state/vibe.json (RISK-OFF allows SHORT
+signals only, RISK-ON allows LONG only, NEUTRAL both).
 
-Never places orders if a review hold is requested, no add to a held market.
+Competition mode (Perp City pre-launch competition, 18 Dec 2026 - 12 Jan 2027):
+1 XP per $1 notional traded, trades under $5 notional or held under 60 s earn
+nothing, and the weekly featured market pays 2 XP per $1. Week 1 (to Tue 22 Dec
+23:59 UTC): ELON-POSTS. While that week runs, ELON-POSTS is scanned first at a
+lower z threshold (0.5) with 3x leverage, and any position in another market is
+flattened to free the single slot ("focus-switch"). ELON-POSTS long capacity is
+0, so only SHORT entries are taken there.
 """
 from __future__ import annotations
 
@@ -47,15 +50,39 @@ ENTRY_Z = 2.0
 EXIT_Z = 0.3
 Z_WINDOW_H = 72.0
 
+# --- competition / featured-market focus (week 1: to Tue 22 Dec 23:59 UTC) ---
+COMP_FEATURED = "ELON-POSTS"
+COMP_FEATURED_UNTIL = dt.datetime(2026, 12, 22, 23, 59, tzinfo=dt.timezone.utc)
+FOCUS_ENTRY_Z = 0.5
+FOCUS_MARGIN = 10.0
+FOCUS_LEVERAGE = 3.0   # quote OK at 3x, 5x -> MarginRatioTooLow ($30 notional)
+MIN_HOLD_S = 90        # competition: <60s closed trades earn no XP
+
+
+def focus_markets() -> list[str]:
+    if dt.datetime.now(dt.timezone.utc) <= COMP_FEATURED_UNTIL:
+        return [COMP_FEATURED]
+    return []
+
 
 def creds():
     return json.load(open(CREDS))
 
 
 def api_get(path: str, key: str):
-    req = urllib.request.Request(BASE + path, headers={"X-API-Key": key})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return json.loads(r.read() or b"{}")
+    last = None
+    for i in range(4):
+        try:
+            req = urllib.request.Request(BASE + path, headers={"X-API-Key": key})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return json.loads(r.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 429:
+                time.sleep(3 + 4 * i)
+                continue
+            raise
+    raise last
 
 
 def usdc_balance(addr: str) -> float:
@@ -123,41 +150,64 @@ def save_cooldown(d: dict):
     json.dump(d, open(os.path.join(STATE_DIR, "perp_cooldown.json"), "w"))
 
 
+# Approved for the atlas-perp-cli3 key (quote matrix 17 Dec). ELON-POSTS is
+# long-capacity 0, so discovery by --long quote misses it; keep the list static.
+APPROVED = ["CHINA-PC", "ELON-POSTS", "ELY", "HOODREV", "HORMUZ-TRANSITS", "IMI",
+            "IRAN-PC", "MAGNETO", "MANDEB-TRANSITS", "PKMN-RWA", "TRUMP-POSTS"]
+
+
 def approved_markets(key: str) -> list[str]:
-    """Quote each liquid market once; the ones the key may trade are cached."""
-    cache = os.path.join(STATE_DIR, "approved_markets.json")
+    return list(APPROVED)
+
+
+def zscore(ticker: str, key: str, ttl: float = 600.0) -> tuple[float, float, int]:
+    """72h z-score of the index, resampled to 15-min buckets (cached 10 min).
+
+    /history caps one response at 1000 rows; high-frequency tickers (1-min
+    updates) would otherwise return only the first ~16h of the window and give
+    a stale z. Page 6h windows, then keep the last value per 15-min bucket.
+    """
+    cpath = os.path.join(STATE_DIR, "perp_zcache.json")
     try:
-        d = json.load(open(cache))
-        if time.time() - d.get("ts", 0) < 6 * 3600:
-            return d["tickers"]
+        cache = json.load(open(cpath))
+    except Exception:
+        cache = {}
+    c = cache.get(ticker)
+    if c and time.time() - float(c.get("ts") or 0) < ttl:
+        return float(c["z"]), float(c["idx"]), int(c["n"])
+    now = dt.datetime.now(dt.timezone.utc)
+    cur = now - dt.timedelta(hours=Z_WINDOW_H)
+    pts: list[tuple[str, float]] = []
+    while cur < now:
+        nxt = min(now, cur + dt.timedelta(hours=6))
+        h = api_get(f"/markets/{ticker}/history?limit=1000&start_time="
+                    f"{cur.strftime('%Y-%m-%dT%H:%M:%SZ')}&end_time={nxt.strftime('%Y-%m-%dT%H:%M:%SZ')}", key)
+        for x in h.get("items", []):
+            if x.get("index_x96"):
+                pts.append((x["ts"], int(x["index_x96"]) / 2 ** 96))
+        cur = nxt
+        time.sleep(0.1)
+    if not pts:
+        res = (0.0, 0.0, 0)
+    else:
+        pts.sort()
+        buckets: dict[str, float] = {}
+        for t, val in pts:
+            k = t[:14] + f"{int(t[14:16]) // 15 * 15:02d}"
+            buckets[k] = val
+        v = [buckets[k] for k in sorted(buckets)]
+        if len(v) < 20:
+            res = (0.0, (v[-1] if v else 0.0), len(v))
+        else:
+            mean = statistics.fmean(v)
+            sd = statistics.pstdev(v) or 1e-12
+            res = ((v[-1] - mean) / sd, v[-1], len(v))
+    cache[ticker] = {"ts": time.time(), "z": res[0], "idx": res[1], "n": res[2]}
+    try:
+        json.dump(cache, open(cpath, "w"))
     except Exception:
         pass
-    mk = api_get("/markets?has_liquidity=true&limit=100", key)["items"]
-    cands = [m["ticker"] for m in mk if m.get("ticker")][:20]
-    ok = []
-    for t in cands:
-        rc, out = cli("quote", "--market", t, "--long", "--margin", "10", "--leverage", "1", "--json")
-        d = parse_json(out)
-        if rc == 0 and isinstance(d, dict) and d.get("fill_price"):
-            ok.append(t)
-        elif isinstance(d, dict) and d.get("error") == "market_not_approved":
-            continue
-        else:
-            continue
-    json.dump({"ts": time.time(), "tickers": ok}, open(cache, "w"))
-    return ok
-
-
-def zscore(ticker: str, key: str) -> tuple[float, float, int]:
-    start = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=Z_WINDOW_H + 1)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    h = api_get(f"/markets/{ticker}/history?limit=1000&start_time={start}", key)
-    it = [x for x in h.get("items", []) if x.get("index_x96")]
-    v = [int(x["index_x96"]) / 2 ** 96 for x in it]
-    if len(v) < 20:
-        return 0.0, (v[-1] if v else 0.0), len(v)
-    mean = statistics.fmean(v)
-    sd = statistics.pstdev(v) or 1e-12
-    return (v[-1] - mean) / sd, v[-1], len(v)
+    return res
 
 
 def open_positions(addr: str, key: str) -> list[dict]:
@@ -175,11 +225,12 @@ def main() -> int:
     if not addr:
         log({"event": "no_trading_address"})
         return 2
+    focus_active = focus_markets()
 
     # 1. Manage existing positions
     positions = open_positions(addr, key)
     if positions:
-        mk = {m["ticker"]: m for m in api_get("/markets?has_liquidity=true&limit=100", key)["items"]}
+        mk = {m["ticker"]: m for m in api_get("/markets?limit=200", key)["items"] if m.get("ticker")}
         for p in positions:
             ticker = next((t for t, m in mk.items() if m.get("perp_address") == p.get("perp_address")), None)
             if not ticker:
@@ -189,9 +240,16 @@ def main() -> int:
             entry = float(p.get("spot_price") or 0) or mark
             is_long = bool(p.get("is_long"))
             pnl_pct = (mark / entry - 1) * (1 if is_long else -1)
-            age_h = (time.time() - float(p.get("open_timestamp") or time.time())) / 3600
+            age_s = time.time() - float(p.get("open_timestamp") or time.time())
+            age_h = age_s / 3600
             why = None
-            if is_long and z <= EXIT_Z:
+            if focus_active and ticker not in focus_active:
+                why = "focus-switch"
+            elif age_s < MIN_HOLD_S:
+                pass  # inside the 60s no-XP window: only a stop may fire
+                if pnl_pct <= -SL_PCT:
+                    why = f"stop {pnl_pct*100:+.1f}%"
+            elif is_long and z <= EXIT_Z:
                 why = f"z-revert {z:+.2f}"
             elif (not is_long) and z >= -EXIT_Z:
                 why = f"z-revert {z:+.2f}"
@@ -213,48 +271,65 @@ def main() -> int:
                      "pnl_pct": round(pnl_pct, 4), "age_h": round(age_h, 1), "n": n})
         return 0
 
-    # 2. Look for entries
+    # 2. Look for entries — featured (2 XP) market first, relaxed threshold
     score, regime = load_vibe()
     bal = usdc_balance(addr)
     if bal >= 0 and bal < MARGIN + 1.0:
         log({"event": "no-cash", "balance": bal, "regime": regime})
         return 0
     approved = approved_markets(key)
-    mk = {m["ticker"]: m for m in api_get("/markets?has_liquidity=true&limit=100", key)["items"]}
-    best = None
+    mk = {m["ticker"]: m for m in api_get("/markets?limit=200", key)["items"] if m.get("ticker")}
+    focus = [t for t in focus_active if t in approved and t in mk]
+    others = sorted([t for t in approved if t not in focus],
+                    key=lambda t: -float(mk.get(t, {}).get("liquidity") or 0))[:4]
     cool = load_cooldown()
-    for t in approved:
-        if t not in mk:
-            continue
-        if time.time() - float(cool.get(t, 0)) < COOLDOWN_S:
-            log({"event": "cooldown", "ticker": t, "age_min": round((time.time() - cool[t]) / 60, 1)})
-            continue
-        z, idx, n = zscore(t, key)
-        if abs(z) < ENTRY_Z:
-            log({"event": "scan", "ticker": t, "z": round(z, 2), "n": n})
-            continue
-        side = "long" if z > 0 else "short"
-        if regime == "RISK-OFF" and side == "long":
-            log({"event": "skip-regime", "ticker": t, "z": round(z, 2), "regime": regime, "score": score})
-            continue
-        if regime == "RISK-ON" and side == "short":
-            log({"event": "skip-regime", "ticker": t, "z": round(z, 2), "regime": regime, "score": score})
-            continue
-        cand = (abs(z), t, side, z)
-        if best is None or cand[0] > best[0]:
-            best = cand
+
+    def scan(tickers: list[str], thr: float, is_focus: bool):
+        local_best = None
+        for t in tickers:
+            if time.time() - float(cool.get(t, 0)) < COOLDOWN_S:
+                log({"event": "cooldown", "ticker": t, "age_min": round((time.time() - cool[t]) / 60, 1)})
+                continue
+            z, idx, n = zscore(t, key)
+            if abs(z) < thr:
+                log({"event": "scan", "ticker": t, "z": round(z, 2), "n": n, "focus": is_focus})
+                continue
+            side = "long" if z > 0 else "short"
+            if is_focus and side == "long":
+                # ELON-POSTS long capacity is 0 -> quote = PriceImpactTooHigh
+                log({"event": "skip-focus-long", "ticker": t, "z": round(z, 2)})
+                continue
+            if regime == "RISK-OFF" and side == "long":
+                log({"event": "skip-regime", "ticker": t, "z": round(z, 2), "regime": regime, "score": score})
+                continue
+            if regime == "RISK-ON" and side == "short":
+                log({"event": "skip-regime", "ticker": t, "z": round(z, 2), "regime": regime, "score": score})
+                continue
+            cand = (abs(z), t, side, z)
+            if local_best is None or cand[0] > local_best[0]:
+                local_best = cand
+        return local_best
+
+    best = scan(focus, FOCUS_ENTRY_Z, True)
+    if best is None:
+        best = scan(others, ENTRY_Z, False)
     if not best:
-        log({"event": "no-entry", "regime": regime, "score": round(score, 2), "balance": bal})
+        log({"event": "no-entry", "regime": regime, "score": round(score, 2), "balance": bal,
+             "focus": focus_active})
         return 0
     _, t, side, z = best
+    is_focus = t in focus
+    margin = FOCUS_MARGIN if is_focus else MARGIN
+    levy = FOCUS_LEVERAGE if is_focus else LEVERAGE
     args = ["open", "--market", t, ("--long" if side == "long" else "--short"),
-            "--margin", str(MARGIN), "--leverage", str(LEVERAGE), "--slippage", str(SLIPPAGE), "--json"]
+            "--margin", str(margin), "--leverage", str(levy), "--slippage", str(SLIPPAGE), "--json"]
     if a.dry:
-        log({"event": "would_open", "ticker": t, "side": side, "z": round(z, 2), "margin": MARGIN})
+        log({"event": "would_open", "ticker": t, "side": side, "z": round(z, 2),
+             "margin": margin, "leverage": levy, "focus": is_focus})
         return 0
     rc, out = cli(*args)
-    log({"event": "open", "ticker": t, "side": side, "z": round(z, 2), "margin": MARGIN,
-         "leverage": LEVERAGE, "regime": regime, "rc": rc, "out": out[:500]})
+    log({"event": "open", "ticker": t, "side": side, "z": round(z, 2), "margin": margin,
+         "leverage": levy, "regime": regime, "focus": is_focus, "rc": rc, "out": out[:500]})
     return 0
 
 

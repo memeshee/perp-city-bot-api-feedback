@@ -572,3 +572,184 @@
 {"event": "scan", "ticker": "ELY", "z": -0.68, "n": 876, "ts": 1797597771.3837175}
 {"event": "scan", "ticker": "IMI", "z": 0.84, "n": 834, "ts": 1797597773.1387312}
 {"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797597773.138982}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 139, "ts": 1797598074.6667361}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.86, "n": 1000, "ts": 1797598076.872138}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 157, "ts": 1797598077.673203}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.2, "n": 1000, "ts": 1797598079.8277264}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.55, "n": 1000, "ts": 1797598081.6641228}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.23, "n": 293, "ts": 1797598082.6547134}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.49, "n": 291, "ts": 1797598083.6090672}
+{"event": "scan", "ticker": "HOODREV", "z": 1.77, "n": 292, "ts": 1797598084.582115}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.24, "n": 877, "ts": 1797598086.3487825}
+{"event": "scan", "ticker": "ELY", "z": -0.68, "n": 876, "ts": 1797598088.0809524}
+{"event": "scan", "ticker": "IMI", "z": 0.84, "n": 833, "ts": 1797598089.9638941}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797598089.964143}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 140, "ts": 1797598386.511362}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.85, "n": 1000, "ts": 1797598388.8523896}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 158, "ts": 1797598389.6704667}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.17, "n": 1000, "ts": 1797598391.739281}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.65, "n": 1000, "ts": 1797598393.743349}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.23, "n": 293, "ts": 1797598394.7262456}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.49, "n": 292, "ts": 1797598395.794505}
+{"event": "scan", "ticker": "HOODREV", "z": 1.77, "n": 292, "ts": 1797598396.7251906}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.25, "n": 877, "ts": 1797598398.4736261}
+{"event": "scan", "ticker": "ELY", "z": -0.64, "n": 876, "ts": 1797598400.283703}
+{"event": "scan", "ticker": "IMI", "z": 0.83, "n": 833, "ts": 1797598402.0638976}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797598402.0641544}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.15, "n": 140, "ts": 1797598716.5488057}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.83, "n": 1000, "ts": 1797598718.5603962}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.08, "n": 158, "ts": 1797598719.3748536}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.15, "n": 1000, "ts": 1797598721.3258414}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.68, "n": 1000, "ts": 1797598723.1938665}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.23, "n": 293, "ts": 1797598724.187668}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.49, "n": 292, "ts": 1797598725.1050353}
+{"event": "scan", "ticker": "HOODREV", "z": 1.77, "n": 292, "ts": 1797598726.1734328}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.25, "n": 877, "ts": 1797598727.9704962}
+{"event": "scan", "ticker": "ELY", "z": -0.63, "n": 876, "ts": 1797598729.7407658}
+{"event": "scan", "ticker": "IMI", "z": 0.83, "n": 833, "ts": 1797598731.5651}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797598731.5653634}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.13, "n": 139, "ts": 1797599046.7802925}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.82, "n": 1000, "ts": 1797599048.7976916}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 157, "ts": 1797599049.5702267}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.12, "n": 1000, "ts": 1797599051.7136207}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.74, "n": 1000, "ts": 1797599053.8635151}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.38, "n": 293, "ts": 1797599054.9829836}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.5, "n": 291, "ts": 1797599056.1104734}
+{"event": "scan", "ticker": "HOODREV", "z": 1.76, "n": 292, "ts": 1797599057.0426698}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.23, "n": 877, "ts": 1797599058.879436}
+{"event": "scan", "ticker": "ELY", "z": -0.62, "n": 876, "ts": 1797599060.585454}
+{"event": "scan", "ticker": "IMI", "z": 0.82, "n": 833, "ts": 1797599062.177369}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797599062.1777213}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.11, "n": 139, "ts": 1797599376.7252216}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.8, "n": 1000, "ts": 1797599378.8274002}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 157, "ts": 1797599380.0748549}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.1, "n": 1000, "ts": 1797599382.0948434}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.75, "n": 1000, "ts": 1797599383.9114854}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.38, "n": 293, "ts": 1797599385.0038288}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.5, "n": 292, "ts": 1797599386.0292084}
+{"event": "scan", "ticker": "HOODREV", "z": 1.76, "n": 292, "ts": 1797599387.0528064}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.23, "n": 877, "ts": 1797599388.9137917}
+{"event": "scan", "ticker": "ELY", "z": -0.63, "n": 876, "ts": 1797599390.6244118}
+{"event": "scan", "ticker": "IMI", "z": 1.02, "n": 834, "ts": 1797599392.2261665}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797599392.2264569}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 137, "ts": 1797599706.677277}
+{"event": "scan", "ticker": "TRUMP-POSTS", "z": -1.79, "n": 1000, "ts": 1797599708.8109922}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 157, "ts": 1797599709.7223678}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.08, "n": 1000, "ts": 1797599711.52244}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.76, "n": 1000, "ts": 1797599713.5937707}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.38, "n": 293, "ts": 1797599714.5868483}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.57, "n": 293, "ts": 1797599715.6017683}
+{"event": "scan", "ticker": "HOODREV", "z": 1.76, "n": 292, "ts": 1797599716.5652282}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.15, "n": 877, "ts": 1797599718.22084}
+{"event": "scan", "ticker": "ELY", "z": -0.61, "n": 876, "ts": 1797599719.849975}
+{"event": "scan", "ticker": "IMI", "z": 1.02, "n": 833, "ts": 1797599721.4071434}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.45, "balance": 24.725258, "ts": 1797599721.4074187}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 136, "ts": 1797600034.4135787}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 157, "ts": 1797600037.4475565}
+{"event": "scan", "ticker": "ELON-POSTS", "z": 0.05, "n": 1000, "ts": 1797600039.7049017}
+{"event": "scan", "ticker": "MAGNETO", "z": -0.76, "n": 1000, "ts": 1797600042.0155897}
+{"event": "scan", "ticker": "IRAN-PC", "z": 1.37, "n": 293, "ts": 1797600043.0309317}
+{"event": "scan", "ticker": "CHINA-PC", "z": 0.58, "n": 292, "ts": 1797600044.057847}
+{"event": "scan", "ticker": "HOODREV", "z": 1.76, "n": 292, "ts": 1797600045.185064}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.02, "n": 877, "ts": 1797600047.0590086}
+{"event": "scan", "ticker": "ELY", "z": -0.58, "n": 876, "ts": 1797600048.9784477}
+{"event": "scan", "ticker": "IMI", "z": 1.02, "n": 833, "ts": 1797600050.7971742}
+{"event": "open", "ticker": "TRUMP-POSTS", "side": "short", "z": -2.24, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 218,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T13:20:55.720229+00:00\",\n  \"created_at\": \"2026-12-18T13:20:53.452535+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797600055.9427361}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.21, "pnl_pct": -0.0002, "age_h": 0.1, "n": 1000, "ts": 1797600357.5317183}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.18, "pnl_pct": -0.0002, "age_h": 0.2, "n": 1000, "ts": 1797600667.6990254}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.15, "pnl_pct": -0.0002, "age_h": 0.3, "n": 1000, "ts": 1797600997.73955}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.58, "pnl_pct": -0.0002, "age_h": 0.3, "n": 1000, "ts": 1797601299.3515754}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.94, "pnl_pct": -0.0002, "age_h": 0.4, "n": 1000, "ts": 1797601627.6566648}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.88, "pnl_pct": -0.0001, "age_h": 0.5, "n": 1000, "ts": 1797601955.211932}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.82, "pnl_pct": -0.0001, "age_h": 0.6, "n": 1000, "ts": 1797602277.8640778}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.75, "pnl_pct": -0.0001, "age_h": 0.7, "n": 1000, "ts": 1797602587.9278793}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.7, "pnl_pct": -0.0001, "age_h": 0.8, "n": 1000, "ts": 1797602917.4681165}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.64, "pnl_pct": -0.0001, "age_h": 0.9, "n": 1000, "ts": 1797603247.7691011}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.59, "pnl_pct": -0.0001, "age_h": 1.0, "n": 1000, "ts": 1797603549.5105515}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.54, "pnl_pct": -0.0001, "age_h": 1.1, "n": 1000, "ts": 1797603878.3803277}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.49, "pnl_pct": -0.0001, "age_h": 1.2, "n": 1000, "ts": 1797604207.6346903}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.45, "pnl_pct": -0.0001, "age_h": 1.2, "n": 1000, "ts": 1797604537.9787364}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.41, "pnl_pct": -0.0001, "age_h": 1.3, "n": 1000, "ts": 1797604840.765421}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.37, "pnl_pct": -0.0001, "age_h": 1.4, "n": 1000, "ts": 1797605168.784844}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.33, "pnl_pct": -0.0001, "age_h": 1.5, "n": 1000, "ts": 1797605495.0792124}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.3, "pnl_pct": -0.0, "age_h": 1.6, "n": 1000, "ts": 1797605818.0719602}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.26, "pnl_pct": -0.0, "age_h": 1.7, "n": 1000, "ts": 1797606127.7972395}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.22, "pnl_pct": -0.0, "age_h": 1.8, "n": 1000, "ts": 1797606457.924085}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.19, "pnl_pct": -0.0, "age_h": 1.9, "n": 1000, "ts": 1797606787.5715742}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.15, "pnl_pct": -0.0, "age_h": 2.0, "n": 1000, "ts": 1797607118.391184}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.09, "pnl_pct": -0.0, "age_h": 2.1, "n": 1000, "ts": 1797607447.8981552}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -2.04, "pnl_pct": -0.0, "age_h": 2.1, "n": 1000, "ts": 1797607778.2527416}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.98, "pnl_pct": -0.0, "age_h": 2.2, "n": 1000, "ts": 1797608107.8519294}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.94, "pnl_pct": -0.0, "age_h": 2.3, "n": 1000, "ts": 1797608435.3672063}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.9, "pnl_pct": -0.0, "age_h": 2.4, "n": 1000, "ts": 1797608758.1285057}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.85, "pnl_pct": -0.0, "age_h": 2.5, "n": 1000, "ts": 1797609067.6409054}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.81, "pnl_pct": -0.0, "age_h": 2.6, "n": 1000, "ts": 1797609397.4937222}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.77, "pnl_pct": -0.0, "age_h": 2.7, "n": 1000, "ts": 1797609728.0892239}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.74, "pnl_pct": -0.0, "age_h": 2.8, "n": 1000, "ts": 1797610057.598182}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.7, "pnl_pct": -0.0, "age_h": 2.9, "n": 1000, "ts": 1797610388.317291}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.67, "pnl_pct": -0.0, "age_h": 3.0, "n": 1000, "ts": 1797610715.6509216}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.64, "pnl_pct": -0.0, "age_h": 3.1, "n": 1000, "ts": 1797611037.67806}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.61, "pnl_pct": -0.0, "age_h": 3.1, "n": 1000, "ts": 1797611347.7057354}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.58, "pnl_pct": -0.0, "age_h": 3.2, "n": 1000, "ts": 1797611677.8019178}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.56, "pnl_pct": -0.0, "age_h": 3.3, "n": 1000, "ts": 1797611997.3155234}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.53, "pnl_pct": -0.0, "age_h": 3.4, "n": 1000, "ts": 1797612307.634748}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.51, "pnl_pct": -0.0, "age_h": 3.5, "n": 1000, "ts": 1797612637.5465598}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.49, "pnl_pct": -0.0, "age_h": 3.6, "n": 1000, "ts": 1797612968.0266626}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.46, "pnl_pct": -0.0, "age_h": 3.7, "n": 1000, "ts": 1797613275.2654636}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.44, "pnl_pct": -0.0, "age_h": 3.8, "n": 1000, "ts": 1797613597.8494794}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.42, "pnl_pct": -0.0, "age_h": 3.9, "n": 1000, "ts": 1797613928.025414}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.4, "pnl_pct": -0.0, "age_h": 3.9, "n": 1000, "ts": 1797614257.9860327}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.39, "pnl_pct": -0.0, "age_h": 4.0, "n": 1000, "ts": 1797614587.93719}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.37, "pnl_pct": -0.0, "age_h": 4.1, "n": 1000, "ts": 1797614917.9101083}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.35, "pnl_pct": -0.0, "age_h": 4.2, "n": 1000, "ts": 1797615247.956321}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.33, "pnl_pct": -0.0, "age_h": 4.3, "n": 1000, "ts": 1797615577.4228456}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.32, "pnl_pct": -0.0, "age_h": 4.4, "n": 1000, "ts": 1797615881.5461392}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.3, "pnl_pct": -0.0, "age_h": 4.5, "n": 1000, "ts": 1797616207.6146927}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.29, "pnl_pct": -0.0, "age_h": 4.6, "n": 1000, "ts": 1797616537.6591544}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.28, "pnl_pct": -0.0, "age_h": 4.7, "n": 1000, "ts": 1797616840.094662}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.26, "pnl_pct": -0.0, "age_h": 4.8, "n": 1000, "ts": 1797617167.796907}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.25, "pnl_pct": -0.0, "age_h": 4.8, "n": 1000, "ts": 1797617497.772156}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.24, "pnl_pct": -0.0, "age_h": 4.9, "n": 1000, "ts": 1797617799.6866796}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.23, "pnl_pct": -0.0, "age_h": 5.0, "n": 1000, "ts": 1797618128.0786543}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.22, "pnl_pct": -0.0, "age_h": 5.1, "n": 1000, "ts": 1797618456.0867307}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.21, "pnl_pct": -0.0, "age_h": 5.2, "n": 1000, "ts": 1797618777.9966629}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.2, "pnl_pct": 0.0002, "age_h": 5.3, "n": 1000, "ts": 1797619088.066863}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.2, "pnl_pct": -0.0, "age_h": 5.4, "n": 1000, "ts": 1797619417.8997784}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": -0.0, "age_h": 5.5, "n": 1000, "ts": 1797619747.7887444}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": -0.0, "age_h": 5.6, "n": 1000, "ts": 1797620077.9530125}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": -0.0004, "age_h": 5.7, "n": 1000, "ts": 1797620407.6488688}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.17, "pnl_pct": -0.0004, "age_h": 5.7, "n": 1000, "ts": 1797620737.5314124}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.17, "pnl_pct": -0.0004, "age_h": 5.8, "n": 1000, "ts": 1797621068.254974}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.17, "pnl_pct": 0.0012, "age_h": 5.9, "n": 1000, "ts": 1797621396.0376942}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.17, "pnl_pct": 0.0011, "age_h": 6.0, "n": 1000, "ts": 1797621720.1345434}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.17, "pnl_pct": 0.001, "age_h": 6.1, "n": 1000, "ts": 1797622027.7133904}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0009, "age_h": 6.2, "n": 1000, "ts": 1797622355.6213806}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0008, "age_h": 6.3, "n": 1000, "ts": 1797622678.171408}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": 0.0008, "age_h": 6.4, "n": 1000, "ts": 1797622987.908029}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": 0.0007, "age_h": 6.5, "n": 1000, "ts": 1797623315.593261}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": 0.0007, "age_h": 6.6, "n": 1000, "ts": 1797623637.9039931}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": 0.0006, "age_h": 6.6, "n": 1000, "ts": 1797623947.6447678}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.19, "pnl_pct": 0.0005, "age_h": 6.7, "n": 1000, "ts": 1797624275.7103524}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0005, "age_h": 6.8, "n": 1000, "ts": 1797624575.4657915}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0005, "age_h": 6.9, "n": 1000, "ts": 1797624897.8846698}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0004, "age_h": 7.0, "n": 1000, "ts": 1797625208.1048434}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0004, "age_h": 7.1, "n": 1000, "ts": 1797625537.539886}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0004, "age_h": 7.2, "n": 1000, "ts": 1797625839.88671}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0003, "age_h": 7.3, "n": 1000, "ts": 1797626167.4823768}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0003, "age_h": 7.3, "n": 1000, "ts": 1797626497.7995152}
+{"event": "hold", "id": 54, "ticker": "TRUMP-POSTS", "z": -1.18, "pnl_pct": 0.0003, "age_h": 7.4, "n": 1000, "ts": 1797626827.7382743}
+{"event": "close", "id": 54, "ticker": "TRUMP-POSTS", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 284,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n    \"position_id\": \"54\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T20:52:03.521148+00:00\",\n  \"created_at\": \"2026-12-18T20:52:01.091335+00:00\",\n  \"perp_address\": \"0x2fa15d17dea3cee3dbca1b14e1ffc23c68450870\",\n  \"trading_address\": \"", "z": 1.68, "pnl_pct": 0.0002, "ts": 1797627123.7719743}
+{"event": "close", "id": 54, "ticker": "TRUMP-POSTS", "why": "focus-switch", "rc": 4, "out": "\n{\"error\":\"execution_failed\",\"message\":\"Trade failed: Position 54 does not exist or is closed\",\"status\":502,\"idempotency_key\":\"cli-10f541dd-64c4-463c-9fa6-69731b4621c3\"}", "z": 1.68, "pnl_pct": 0.0002, "ts": 1797627142.5867922}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 165, "focus": false, "ts": 1797627196.5194497}
+{"event": "cooldown", "ticker": "TRUMP-POSTS", "age_min": 1.2, "ts": 1797627196.519709}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 187, "focus": false, "ts": 1797627203.629147}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.06, "n": 288, "focus": false, "ts": 1797627211.0350988}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 166, "focus": false, "ts": 1797627218.4936087}
+{"event": "cooldown", "ticker": "TRUMP-POSTS", "age_min": 1.6, "ts": 1797627218.4938622}
+{"event": "scan", "ticker": "HOODREV", "z": 1.54, "n": 288, "focus": false, "ts": 1797627225.3797338}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 187, "focus": false, "ts": 1797627225.8508706}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.08, "n": 289, "focus": false, "ts": 1797627232.9744332}
+{"event": "scan", "ticker": "IRAN-PC", "z": 0.06, "n": 288, "focus": false, "ts": 1797627233.6996408}
+{"event": "open", "ticker": "ELON-POSTS", "side": "short", "z": -0.59, "margin": 10.0, "leverage": 3.0, "regime": "NEUTRAL", "focus": true, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 291,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 3,\n    \"margin\": 10,\n    \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T20:55:18.317085+00:00\",\n  \"created_at\": \"2026-12-18T20:55:16.149412+00:00\",\n  \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797627318.5625262}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -0.59, "pnl_pct": -0.0019, "age_h": 0.0, "n": 289, "ts": 1797627454.0530422}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -0.59, "pnl_pct": -0.0017, "age_h": 0.1, "n": 289, "ts": 1797627623.5997407}

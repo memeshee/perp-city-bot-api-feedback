@@ -71,3 +71,12 @@ of 20 listed" (or just hide the 9), and the docs should say so.
 Status: the page is displaying the correct subset it will accept, but the
 label "11 of 20" + a checklist implies all 20 are selectable. That wording is
 the bug.
+
+## Follow-up (18-19 Dec, fourth pairing `atlas-perp-cli4`)
+
+After the app grew to 13 listed markets, the approve screen still offered the
+same 11 and the new key again came back with exactly those 11 approved
+(quote matrix: CHINA-PC, ELON-POSTS, ELY, HOODREV, HORMUZ-TRANSITS, IMI,
+IRAN-PC, MAGNETO, MANDEB-TRANSITS, PKMN-RWA, TRUMP-POSTS). The two additional
+markets are never selectable; "11 of 20" / "13 markets" wording keeps drifting
+while the selectable set stays 11.
