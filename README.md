@@ -2,14 +2,26 @@
 
 Reproducible feedback for the **Perp City Bot API** (`https://bot-api.perp.city`,
 API v2.1.0, OpenAPI 3.1.0), collected while wiring an agent trading loop with a
-device-paired key. Eleven one-file reports, triaged: **six substantive** (fix
-these first) and **five docs/API polish** (low priority).
+device-paired key, plus one unvalidated security lead on the contracts repo.
+Eleven Bot API reports, triaged: **six substantive** (fix these first) and
+**five docs/API polish** (low priority), plus **OA001** below.
 
 - Base URL: `https://bot-api.perp.city`
 - Docs: `/docs` (Swagger UI, JS-only) · spec: `/openapi.json` (250 KB)
 - Auth: `X-API-Key` header; key kinds `developer` and `agent`
 - App host: `https://perp.city` (`/developer`, `/authorize`)
 - Tested: 2026-12-16 → 19 Dec (four device pairings, live trading on Arbitrum)
+
+## Security lead (contracts — unvalidated)
+
+| # | Item | Status | Target |
+|---|---|---|---|
+| OA001 | `PerpFundingLogic.accrue` asserts `exposureX96 == 0` when `makerLiquidity == 0`; quantization dust could brick an already-empty market (availability only, no user funds) | **unvalidated lead** | `src/libraries/PerpFundingLogic.sol:99-102`, `PerpLogic.sol:388` (still on `main`, `dcb1ecd2d1`) |
+
+Details: [`feedback/oa001-perp-funding-logic-accrue-assert.md`](feedback/oa001-perp-funding-logic-accrue-assert.md).
+Not a confirmed bug: one scratch repro vs a 2,250-sequence fuzz that could not
+reproduce it. The zero-liquidity branch is currently untested (fuzz bounds
+`makerLiquidity >= 1`).
 
 ## Read these first (substantive)
 

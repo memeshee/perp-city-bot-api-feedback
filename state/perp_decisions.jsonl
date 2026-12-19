@@ -1155,3 +1155,8 @@
 {"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 216, "focus": false, "ts": 1797654017.9523954}
 {"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 195, "focus": false, "ts": 1797654026.4662075}
 {"event": "no-entry", "regime": "NEUTRAL", "score": 0.68, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797654026.4664772}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.08, "ts": 1797654306.672503}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.9, "n": 289, "focus": false, "ts": 1797654306.673263}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 216, "focus": false, "ts": 1797654315.954386}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 195, "focus": false, "ts": 1797654315.9547412}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.16, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1114,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T04:25:20.928518+00:00\",\n  \"created_at\": \"2026-12-19T04:25:19.233873+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0", "ts": 1797654321.152538}
