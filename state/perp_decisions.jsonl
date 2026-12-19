@@ -753,3 +753,405 @@
 {"event": "open", "ticker": "ELON-POSTS", "side": "short", "z": -0.59, "margin": 10.0, "leverage": 3.0, "regime": "NEUTRAL", "focus": true, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 291,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 3,\n    \"margin\": 10,\n    \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T20:55:18.317085+00:00\",\n  \"created_at\": \"2026-12-18T20:55:16.149412+00:00\",\n  \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797627318.5625262}
 {"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -0.59, "pnl_pct": -0.0019, "age_h": 0.0, "n": 289, "ts": 1797627454.0530422}
 {"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -0.59, "pnl_pct": -0.0017, "age_h": 0.1, "n": 289, "ts": 1797627623.5997407}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -0.59, "pnl_pct": -0.0019, "age_h": 0.1, "n": 289, "ts": 1797627776.3584447}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -1.49, "pnl_pct": -0.0017, "age_h": 0.2, "n": 289, "ts": 1797628102.018732}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -1.49, "pnl_pct": -0.0016, "age_h": 0.3, "n": 289, "ts": 1797628386.5985885}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -1.64, "pnl_pct": -0.0019, "age_h": 0.4, "n": 289, "ts": 1797628730.3125398}
+{"event": "hold", "id": 99, "ticker": "ELON-POSTS", "z": -1.64, "pnl_pct": -0.0017, "age_h": 0.5, "n": 289, "ts": 1797629046.3096254}
+{"event": "close", "id": 99, "ticker": "ELON-POSTS", "why": "z-revert -0.07", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 313,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n    \"position_id\": \"99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T21:29:54.888948+00:00\",\n  \"created_at\": \"2026-12-18T21:29:52.873785+00:00\",\n  \"perp_address\": \"0x1dbfa6c12f242ed8c43f1ba4ac20f7f7f72ae621\",\n  \"trading_address\": \"", "z": -0.07, "pnl_pct": -0.0021, "ts": 1797629395.1459353}
+{"event": "cooldown", "ticker": "ELON-POSTS", "age_min": 5.2, "ts": 1797629706.8097627}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.09, "n": 289, "focus": false, "ts": 1797629715.564896}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 189, "focus": false, "ts": 1797629733.7203808}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 168, "focus": false, "ts": 1797629742.4304502}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.41, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 317,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T21:35:46.501121+00:00\",\n  \"created_at\": \"2026-12-18T21:35:45.230652+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797629746.7367656}
+{"event": "close", "id": 35, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 318,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"35\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T21:40:15.320903+00:00\",\n  \"created_at\": \"2026-12-18T21:40:13.562025+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.41, "pnl_pct": -0.0001, "ts": 1797630015.6379554}
+{"event": "cooldown", "ticker": "ELON-POSTS", "age_min": 15.7, "ts": 1797630336.9506276}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 289, "focus": false, "ts": 1797630346.7701302}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.5, "ts": 1797630346.770246}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.01, "n": 190, "focus": false, "ts": 1797630355.379012}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 169, "focus": false, "ts": 1797630363.9710703}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.52, "balance": 24.387361, "focus": ["ELON-POSTS"], "ts": 1797630363.9712718}
+{"event": "cooldown", "ticker": "ELON-POSTS", "age_min": 21.2, "ts": 1797630666.446145}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 289, "focus": false, "ts": 1797630666.446613}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.8, "ts": 1797630666.44678}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.01, "n": 190, "focus": false, "ts": 1797630666.4470835}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 169, "focus": false, "ts": 1797630666.4474175}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.52, "balance": 24.387361, "focus": ["ELON-POSTS"], "ts": 1797630666.4475663}
+{"event": "cooldown", "ticker": "ELON-POSTS", "age_min": 26.2, "ts": 1797630969.5136497}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 288, "focus": false, "ts": 1797630978.6058934}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.0, "ts": 1797630978.6060908}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797630987.8669112}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 170, "focus": false, "ts": 1797630996.705267}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.52, "balance": 24.387361, "focus": ["ELON-POSTS"], "ts": 1797630996.7054887}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.16, "ts": 1797631310.0412922}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 288, "focus": false, "ts": 1797631310.041785}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.6, "ts": 1797631310.041945}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797631310.0422676}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 170, "focus": false, "ts": 1797631310.0426316}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.387361, "focus": ["ELON-POSTS"], "ts": 1797631310.0427783}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.16, "ts": 1797631625.208976}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.06, "n": 289, "focus": false, "ts": 1797631633.7422214}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.0, "ts": 1797631633.7424512}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797631642.2201219}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 170, "focus": false, "ts": 1797631650.449935}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.387361, "focus": ["ELON-POSTS"], "ts": 1797631650.450114}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.14, "ts": 1797631938.1808906}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.06, "n": 289, "focus": false, "ts": 1797631938.1813755}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797631947.088464}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 170, "focus": false, "ts": 1797631947.0888119}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.33, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 342,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T22:12:31.467533+00:00\",\n  \"created_at\": \"2026-12-18T22:12:29.844335+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797631951.7086256}
+{"event": "close", "id": 41, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 361,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"41\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T22:17:10.788135+00:00\",\n  \"created_at\": \"2026-12-18T22:17:09.162760+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.33, "pnl_pct": -0.0033, "ts": 1797632231.04343}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.14, "ts": 1797632569.485592}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.01, "n": 289, "focus": false, "ts": 1797632578.1765857}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.8, "ts": 1797632578.1767833}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797632586.712609}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 171, "focus": false, "ts": 1797632595.101426}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.340151, "focus": ["ELON-POSTS"], "ts": 1797632595.101617}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.14, "ts": 1797632886.5013492}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.01, "n": 289, "focus": false, "ts": 1797632886.5017662}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.9, "ts": 1797632886.5019305}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797632886.502242}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 171, "focus": false, "ts": 1797632886.5025823}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.340151, "focus": ["ELON-POSTS"], "ts": 1797632886.5027266}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.11, "ts": 1797633229.8410897}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.0, "n": 289, "focus": false, "ts": 1797633238.7072225}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.8, "ts": 1797633238.7074497}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797633247.4787326}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 172, "focus": false, "ts": 1797633257.133606}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.340151, "focus": ["ELON-POSTS"], "ts": 1797633257.1338398}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.11, "ts": 1797633546.0479157}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.0, "n": 289, "focus": false, "ts": 1797633546.0485911}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.9, "ts": 1797633546.0488377}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797633546.049346}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 172, "focus": false, "ts": 1797633546.0499105}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.340151, "focus": ["ELON-POSTS"], "ts": 1797633546.050155}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.07, "ts": 1797633859.4657195}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.1, "n": 288, "focus": false, "ts": 1797633869.110325}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.3, "ts": 1797633869.1105485}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 194, "focus": false, "ts": 1797633877.878788}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 173, "focus": false, "ts": 1797633886.411525}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.340151, "focus": ["ELON-POSTS"], "ts": 1797633886.4117653}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.07, "ts": 1797634176.5169344}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.1, "n": 288, "focus": false, "ts": 1797634176.5173821}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 194, "focus": false, "ts": 1797634185.2133965}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 173, "focus": false, "ts": 1797634185.213752}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.42, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 544,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T22:49:49.690904+00:00\",\n  \"created_at\": \"2026-12-18T22:49:48.202551+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797634189.9727798}
+{"event": "close", "id": 49, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 566,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"49\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T22:55:11.419190+00:00\",\n  \"created_at\": \"2026-12-18T22:55:09.680114+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.42, "pnl_pct": -0.002, "ts": 1797634511.625893}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.01, "ts": 1797634822.8642232}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.06, "n": 289, "focus": false, "ts": 1797634831.487233}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.3, "ts": 1797634831.4874713}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.01, "n": 195, "focus": false, "ts": 1797634839.983606}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 174, "focus": false, "ts": 1797634848.8245816}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.286815, "focus": ["ELON-POSTS"], "ts": 1797634848.8248043}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.01, "ts": 1797635136.8235238}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.06, "n": 289, "focus": false, "ts": 1797635136.8251867}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.4, "ts": 1797635136.8253794}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.01, "n": 195, "focus": false, "ts": 1797635136.8256934}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 174, "focus": false, "ts": 1797635136.8260295}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.286815, "focus": ["ELON-POSTS"], "ts": 1797635136.826166}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.42, "ts": 1797635479.5415192}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.04, "n": 288, "focus": false, "ts": 1797635488.2227993}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.3, "ts": 1797635488.222991}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 196, "focus": false, "ts": 1797635496.8782547}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 175, "focus": false, "ts": 1797635505.687284}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.286815, "focus": ["ELON-POSTS"], "ts": 1797635505.6875508}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.42, "ts": 1797635796.409192}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.04, "n": 288, "focus": false, "ts": 1797635796.4096372}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.4, "ts": 1797635796.409799}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 196, "focus": false, "ts": 1797635796.4101067}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 175, "focus": false, "ts": 1797635796.4104447}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.286815, "focus": ["ELON-POSTS"], "ts": 1797635796.4105923}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.59, "ts": 1797636120.625825}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.03, "n": 289, "focus": false, "ts": 1797636128.9740684}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.0, "ts": 1797636128.974266}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 196, "focus": false, "ts": 1797636138.5686839}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 175, "focus": false, "ts": 1797636147.051703}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.286815, "focus": ["ELON-POSTS"], "ts": 1797636147.0518904}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.59, "ts": 1797636425.8194847}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.03, "n": 289, "focus": false, "ts": 1797636425.8198988}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 196, "focus": false, "ts": 1797636434.737476}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 175, "focus": false, "ts": 1797636434.7378254}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.46, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 713,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T23:27:18.681603+00:00\",\n  \"created_at\": \"2026-12-18T23:27:16.932881+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797636438.8652709}
+{"event": "close", "id": 56, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 740,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"56\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-18T23:32:40.348145+00:00\",\n  \"created_at\": \"2026-12-18T23:32:38.941154+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.46, "pnl_pct": -0.0012, "ts": 1797636760.509122}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.59, "ts": 1797637100.237102}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 289, "focus": false, "ts": 1797637109.1254268}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.8, "ts": 1797637109.1256335}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 197, "focus": false, "ts": 1797637117.956827}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 176, "focus": false, "ts": 1797637127.4886606}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.234158, "focus": ["ELON-POSTS"], "ts": 1797637127.4888434}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.59, "ts": 1797637416.3314464}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.07, "n": 289, "focus": false, "ts": 1797637416.3318582}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.9, "ts": 1797637416.3320212}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 197, "focus": false, "ts": 1797637416.3323648}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 176, "focus": false, "ts": 1797637416.3326843}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.234158, "focus": ["ELON-POSTS"], "ts": 1797637416.332829}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.56, "ts": 1797637729.3345299}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.02, "n": 289, "focus": false, "ts": 1797637739.7374926}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.3, "ts": 1797637739.7376895}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 198, "focus": false, "ts": 1797637748.643642}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 177, "focus": false, "ts": 1797637756.9168704}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.234158, "focus": ["ELON-POSTS"], "ts": 1797637756.9170578}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.56, "ts": 1797638033.766028}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.02, "n": 289, "focus": false, "ts": 1797638033.7662814}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.2, "ts": 1797638033.7664185}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 198, "focus": false, "ts": 1797638033.7665849}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 177, "focus": false, "ts": 1797638033.7667549}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.234158, "focus": ["ELON-POSTS"], "ts": 1797638033.7668378}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.56, "ts": 1797638359.549683}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.02, "n": 288, "focus": false, "ts": 1797638368.1178098}
+{"event": "cooldown", "ticker": "ELY", "age_min": 26.8, "ts": 1797638368.1180058}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 199, "focus": false, "ts": 1797638376.55828}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 178, "focus": false, "ts": 1797638385.586708}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.55, "balance": 24.234158, "focus": ["ELON-POSTS"], "ts": 1797638385.5868871}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.56, "ts": 1797638676.4170022}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.02, "n": 288, "focus": false, "ts": 1797638676.4174485}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 199, "focus": false, "ts": 1797638684.9454527}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 178, "focus": false, "ts": 1797638684.9458032}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.54, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 829,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T00:04:55.168928+00:00\",\n  \"created_at\": \"2026-12-19T00:04:47.613859+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797638695.3339157}
+{"event": "close", "id": 62, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 839,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"62\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T00:10:09.945797+00:00\",\n  \"created_at\": \"2026-12-19T00:10:08.456041+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.54, "pnl_pct": -0.0008, "ts": 1797639010.1210701}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.51, "ts": 1797639348.847717}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.01, "n": 289, "focus": false, "ts": 1797639357.6157815}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.8, "ts": 1797639357.6159692}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 200, "focus": false, "ts": 1797639366.2569094}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 179, "focus": false, "ts": 1797639375.0527096}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.181724, "focus": ["ELON-POSTS"], "ts": 1797639375.0528944}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.51, "ts": 1797639666.1025162}
+{"event": "scan", "ticker": "PKMN-RWA", "z": -0.01, "n": 289, "focus": false, "ts": 1797639666.1029298}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.9, "ts": 1797639666.1030931}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 200, "focus": false, "ts": 1797639666.1034524}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 179, "focus": false, "ts": 1797639666.1037927}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.181724, "focus": ["ELON-POSTS"], "ts": 1797639666.1039407}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.48, "ts": 1797640009.7284076}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.04, "n": 288, "focus": false, "ts": 1797640018.7677693}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.8, "ts": 1797640018.768024}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 200, "focus": false, "ts": 1797640027.4599757}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 180, "focus": false, "ts": 1797640036.4830399}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.181724, "focus": ["ELON-POSTS"], "ts": 1797640036.4832249}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.48, "ts": 1797640326.4732518}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.04, "n": 288, "focus": false, "ts": 1797640326.473695}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.9, "ts": 1797640326.4738572}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 200, "focus": false, "ts": 1797640326.4741635}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 180, "focus": false, "ts": 1797640326.474506}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.181724, "focus": ["ELON-POSTS"], "ts": 1797640326.474652}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.49, "ts": 1797640670.4496305}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.11, "n": 289, "focus": false, "ts": 1797640678.9739206}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.8, "ts": 1797640678.974124}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 201, "focus": false, "ts": 1797640687.7852218}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 180, "focus": false, "ts": 1797640697.106687}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.181724, "focus": ["ELON-POSTS"], "ts": 1797640697.1068861}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.49, "ts": 1797640986.6530943}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.11, "n": 289, "focus": false, "ts": 1797640986.65372}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 201, "focus": false, "ts": 1797640995.4784262}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 180, "focus": false, "ts": 1797640995.478785}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.63, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 873,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T00:43:18.928096+00:00\",\n  \"created_at\": \"2026-12-19T00:43:17.433445+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797640999.1235976}
+{"event": "close", "id": 65, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 879,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"65\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T00:48:39.997042+00:00\",\n  \"created_at\": \"2026-12-19T00:48:38.426271+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.63, "pnl_pct": -0.0005, "ts": 1797641320.1863716}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.47, "ts": 1797641658.5783594}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.17, "n": 289, "focus": false, "ts": 1797641668.2327645}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.8, "ts": 1797641668.2329695}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 202, "focus": false, "ts": 1797641676.8949854}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 181, "focus": false, "ts": 1797641685.6071713}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.12939, "focus": ["ELON-POSTS"], "ts": 1797641685.6074126}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.47, "ts": 1797641975.7660403}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.17, "n": 289, "focus": false, "ts": 1797641975.7664807}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.9, "ts": 1797641975.7666464}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 202, "focus": false, "ts": 1797641975.7669528}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 181, "focus": false, "ts": 1797641975.7672644}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.12939, "focus": ["ELON-POSTS"], "ts": 1797641975.7674432}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.44, "ts": 1797642291.8930376}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.16, "n": 289, "focus": false, "ts": 1797642300.378498}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.3, "ts": 1797642300.3786974}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 203, "focus": false, "ts": 1797642308.9541206}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 182, "focus": false, "ts": 1797642317.8632314}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.12939, "focus": ["ELON-POSTS"], "ts": 1797642317.8634472}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.44, "ts": 1797642593.317633}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.16, "n": 289, "focus": false, "ts": 1797642593.3180451}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.2, "ts": 1797642593.3182075}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 203, "focus": false, "ts": 1797642593.3185647}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 182, "focus": false, "ts": 1797642593.3189144}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.12939, "focus": ["ELON-POSTS"], "ts": 1797642593.319057}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.42, "ts": 1797642911.9678383}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.2, "n": 289, "focus": false, "ts": 1797642925.352547}
+{"event": "cooldown", "ticker": "ELY", "age_min": 26.8, "ts": 1797642925.3527553}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 203, "focus": false, "ts": 1797642933.9335892}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 183, "focus": false, "ts": 1797642942.6518712}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.12939, "focus": ["ELON-POSTS"], "ts": 1797642942.6520538}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.42, "ts": 1797643205.5217695}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.2, "n": 289, "focus": false, "ts": 1797643205.522208}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 203, "focus": false, "ts": 1797643214.866788}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 183, "focus": false, "ts": 1797643214.8671312}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.53, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 916,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T01:20:18.848868+00:00\",\n  \"created_at\": \"2026-12-19T01:20:16.781002+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797643219.0937421}
+{"event": "close", "id": 68, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 924,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"68\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T01:25:09.034491+00:00\",\n  \"created_at\": \"2026-12-19T01:25:07.465691+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.53, "pnl_pct": -0.0005, "ts": 1797643509.2621932}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.39, "ts": 1797643821.6340537}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.24, "n": 289, "focus": false, "ts": 1797643830.4528728}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.4, "ts": 1797643830.4530725}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 204, "focus": false, "ts": 1797643839.0444238}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 184, "focus": false, "ts": 1797643848.2868216}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.077129, "focus": ["ELON-POSTS"], "ts": 1797643848.2870083}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.39, "ts": 1797644136.6737063}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.24, "n": 289, "focus": false, "ts": 1797644136.6741223}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.5, "ts": 1797644136.6742857}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 204, "focus": false, "ts": 1797644136.674645}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 184, "focus": false, "ts": 1797644136.6749597}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.077129, "focus": ["ELON-POSTS"], "ts": 1797644136.6751046}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.13, "ts": 1797644479.4796472}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.28, "n": 288, "focus": false, "ts": 1797644488.1138775}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.3, "ts": 1797644488.1140773}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 205, "focus": false, "ts": 1797644497.5887828}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 185, "focus": false, "ts": 1797644507.005572}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.077129, "focus": ["ELON-POSTS"], "ts": 1797644507.0057566}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.13, "ts": 1797644796.387621}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.28, "n": 288, "focus": false, "ts": 1797644796.390732}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.5, "ts": 1797644796.3913977}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 205, "focus": false, "ts": 1797644796.3927004}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 185, "focus": false, "ts": 1797644796.3943956}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.077129, "focus": ["ELON-POSTS"], "ts": 1797644796.3950975}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.66, "ts": 1797645119.8685582}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 289, "focus": false, "ts": 1797645128.9602182}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.0, "ts": 1797645128.961097}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 206, "focus": false, "ts": 1797645137.6674213}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 185, "focus": false, "ts": 1797645146.5846467}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.61, "balance": 24.077129, "focus": ["ELON-POSTS"], "ts": 1797645146.5848439}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.66, "ts": 1797645425.7448123}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 289, "focus": false, "ts": 1797645425.7474287}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 206, "focus": false, "ts": 1797645434.761087}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 185, "focus": false, "ts": 1797645434.7629554}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.3, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 965,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T01:57:19.068973+00:00\",\n  \"created_at\": \"2026-12-19T01:57:17.108291+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0x", "ts": 1797645439.8202267}
+{"event": "close", "id": 72, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 968,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"72\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T02:02:14.105418+00:00\",\n  \"created_at\": \"2026-12-19T02:02:11.834551+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"", "z": -2.3, "pnl_pct": -0.0006, "ts": 1797645734.388966}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.53, "ts": 1797646046.9920447}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.34, "n": 289, "focus": false, "ts": 1797646055.5780864}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.4, "ts": 1797646055.578985}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 207, "focus": false, "ts": 1797646064.2977884}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 186, "focus": false, "ts": 1797646073.1832376}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 24.046449, "focus": ["ELON-POSTS"], "ts": 1797646073.1840498}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.53, "ts": 1797646342.11915}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.34, "n": 289, "focus": false, "ts": 1797646342.1198723}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.1, "ts": 1797646342.1200395}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 207, "focus": false, "ts": 1797646342.1203706}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 186, "focus": false, "ts": 1797646342.1206937}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 24.046449, "focus": ["ELON-POSTS"], "ts": 1797646342.1208363}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.2, "ts": 1797646678.937615}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 289, "focus": false, "ts": 1797646688.2985284}
+{"event": "cooldown", "ticker": "ELY", "age_min": 15.9, "ts": 1797646688.2987223}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 208, "focus": false, "ts": 1797646697.0237277}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 187, "focus": false, "ts": 1797646705.768866}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 24.046449, "focus": ["ELON-POSTS"], "ts": 1797646705.769053}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.2, "ts": 1797646986.4618545}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.37, "n": 289, "focus": false, "ts": 1797646986.4622674}
+{"event": "cooldown", "ticker": "ELY", "age_min": 20.9, "ts": 1797646986.4624963}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 208, "focus": false, "ts": 1797646986.462807}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 187, "focus": false, "ts": 1797646986.463108}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 24.046449, "focus": ["ELON-POSTS"], "ts": 1797646986.4632506}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.17, "ts": 1797647319.444745}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.31, "n": 288, "focus": false, "ts": 1797647328.3737845}
+{"event": "cooldown", "ticker": "ELY", "age_min": 26.6, "ts": 1797647328.3739843}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 208, "focus": false, "ts": 1797647336.6047666}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 188, "focus": false, "ts": 1797647345.2458997}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 24.046449, "focus": ["ELON-POSTS"], "ts": 1797647345.246101}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.17, "ts": 1797647610.9130025}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.31, "n": 288, "focus": false, "ts": 1797647610.9134583}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 208, "focus": false, "ts": 1797647619.3611856}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 188, "focus": false, "ts": 1797647619.3615716}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.02, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1003,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T02:33:43.869919+00:00\",\n  \"created_at\": \"2026-12-19T02:33:42.085515+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0", "ts": 1797647624.0715008}
+{"event": "close", "id": 75, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1007,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"75\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T02:38:59.595463+00:00\",\n  \"created_at\": \"2026-12-19T02:38:58.008208+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": ", "z": -2.02, "pnl_pct": -0.0005, "ts": 1797647939.7905474}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.11, "ts": 1797648259.0583618}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.32, "n": 288, "focus": false, "ts": 1797648267.826213}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.5, "ts": 1797648267.8264399}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 209, "focus": false, "ts": 1797648276.6401064}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 189, "focus": false, "ts": 1797648285.646673}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 23.994208, "focus": ["ELON-POSTS"], "ts": 1797648285.646912}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.11, "ts": 1797648576.0607076}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.32, "n": 288, "focus": false, "ts": 1797648576.0611234}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.6, "ts": 1797648576.061285}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 209, "focus": false, "ts": 1797648576.0616374}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 189, "focus": false, "ts": 1797648576.061952}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 23.994208, "focus": ["ELON-POSTS"], "ts": 1797648576.0620952}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.11, "ts": 1797648920.4489436}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.75, "n": 288, "focus": false, "ts": 1797648929.140474}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.5, "ts": 1797648929.140675}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 210, "focus": false, "ts": 1797648938.0514648}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 189, "focus": false, "ts": 1797648946.842859}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 23.994208, "focus": ["ELON-POSTS"], "ts": 1797648946.8431726}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.11, "ts": 1797649209.5715392}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.75, "n": 288, "focus": false, "ts": 1797649209.572131}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.2, "ts": 1797649209.5724006}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 210, "focus": false, "ts": 1797649209.5728648}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 189, "focus": false, "ts": 1797649209.5733557}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.66, "balance": 23.994208, "focus": ["ELON-POSTS"], "ts": 1797649209.5735862}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.05, "ts": 1797649548.7477808}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.77, "n": 289, "focus": false, "ts": 1797649557.4930503}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.0, "ts": 1797649557.4932437}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 211, "focus": false, "ts": 1797649566.8879607}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 190, "focus": false, "ts": 1797649575.4921544}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.994208, "focus": ["ELON-POSTS"], "ts": 1797649575.49238}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 3.05, "ts": 1797649849.3929214}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.77, "n": 289, "focus": false, "ts": 1797649849.3933578}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 211, "focus": false, "ts": 1797649857.7221732}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 190, "focus": false, "ts": 1797649857.7225757}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.12, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1040,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T03:11:02.088572+00:00\",\n  \"created_at\": \"2026-12-19T03:11:00.162280+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0", "ts": 1797649862.3020346}
+{"event": "close", "id": 78, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1044,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"78\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T03:16:04.397976+00:00\",\n  \"created_at\": \"2026-12-19T03:16:02.775047+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": ", "z": -2.12, "pnl_pct": -0.0003, "ts": 1797650164.6118324}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.99, "ts": 1797650478.4729207}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.8, "n": 289, "focus": false, "ts": 1797650487.0143528}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.4, "ts": 1797650487.0145578}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 212, "focus": false, "ts": 1797650495.3236206}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797650503.9339287}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.941945, "focus": ["ELON-POSTS"], "ts": 1797650503.9341118}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.99, "ts": 1797650766.6195116}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.8, "n": 289, "focus": false, "ts": 1797650766.6215606}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.0, "ts": 1797650766.621742}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 212, "focus": false, "ts": 1797650766.6220512}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 191, "focus": false, "ts": 1797650766.6224089}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.941945, "focus": ["ELON-POSTS"], "ts": 1797650766.6225615}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.1, "ts": 1797651109.2579474}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.74, "n": 289, "focus": false, "ts": 1797651118.1572108}
+{"event": "cooldown", "ticker": "ELY", "age_min": 15.9, "ts": 1797651118.1574404}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 213, "focus": false, "ts": 1797651127.1680162}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 192, "focus": false, "ts": 1797651136.5090747}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.941945, "focus": ["ELON-POSTS"], "ts": 1797651136.509263}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.1, "ts": 1797651425.454671}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.74, "n": 289, "focus": false, "ts": 1797651425.4552472}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.0, "ts": 1797651425.455515}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 213, "focus": false, "ts": 1797651425.455942}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.01, "n": 192, "focus": false, "ts": 1797651425.4564273}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.941945, "focus": ["ELON-POSTS"], "ts": 1797651425.4566305}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.06, "ts": 1797651739.5996306}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.73, "n": 288, "focus": false, "ts": 1797651748.0926955}
+{"event": "cooldown", "ticker": "ELY", "age_min": 26.4, "ts": 1797651748.0928946}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 213, "focus": false, "ts": 1797651756.7230692}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797651765.5443377}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.941945, "focus": ["ELON-POSTS"], "ts": 1797651765.544525}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.06, "ts": 1797652056.7282956}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.73, "n": 288, "focus": false, "ts": 1797652056.7287304}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 213, "focus": false, "ts": 1797652065.2383475}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 193, "focus": false, "ts": 1797652065.2387178}
+{"event": "open", "ticker": "ELY", "side": "short", "z": -2.19, "margin": 10.0, "leverage": 1.0, "regime": "NEUTRAL", "focus": false, "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1080,\n  \"status\": \"succeeded\",\n  \"action\": \"open_taker\",\n  \"params\": {\n    \"is_long\": false,\n    \"leverage\": 1,\n    \"margin\": 10,\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T03:47:49.786381+00:00\",\n  \"created_at\": \"2026-12-19T03:47:48.250561+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": \"0x04d1c514fcd78ab9c19f3e3850d3d86a0d91a45f\",\n  \"tx_hash\": \"0", "ts": 1797652070.0789378}
+{"event": "close", "id": 81, "ticker": "ELY", "why": "focus-switch", "rc": 0, "out": "{\n  \"error\": null,\n  \"id\": 1086,\n  \"status\": \"succeeded\",\n  \"action\": \"close\",\n  \"params\": {\n    \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n    \"position_id\": \"81\",\n    \"slippage_pct\": 2\n  },\n  \"updated_at\": \"2026-12-19T03:53:10.270232+00:00\",\n  \"created_at\": \"2026-12-19T03:53:08.706091+00:00\",\n  \"perp_address\": \"0xb364c9b40cafb2d4c14b9ed6d29ea36dd1a7ac99\",\n  \"trading_address\": ", "z": -2.19, "pnl_pct": -0.0003, "ts": 1797652390.4806592}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.19, "ts": 1797652731.196073}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.88, "n": 288, "focus": false, "ts": 1797652740.3799026}
+{"event": "cooldown", "ticker": "ELY", "age_min": 5.8, "ts": 1797652740.380102}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 214, "focus": false, "ts": 1797652748.894417}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 194, "focus": false, "ts": 1797652757.2729008}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797652757.27311}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.19, "ts": 1797653045.2216544}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.88, "n": 288, "focus": false, "ts": 1797653045.2226496}
+{"event": "cooldown", "ticker": "ELY", "age_min": 10.9, "ts": 1797653045.2228677}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": -0.01, "n": 214, "focus": false, "ts": 1797653045.2232475}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 194, "focus": false, "ts": 1797653045.2236652}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.67, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797653045.223833}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 1.93, "ts": 1797653359.5013902}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.97, "n": 289, "focus": false, "ts": 1797653368.591284}
+{"event": "cooldown", "ticker": "ELY", "age_min": 16.3, "ts": 1797653368.5915122}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 215, "focus": false, "ts": 1797653377.7961586}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 194, "focus": false, "ts": 1797653386.9563825}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.68, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797653386.9565372}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 1.93, "ts": 1797653676.697537}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.97, "n": 289, "focus": false, "ts": 1797653676.697955}
+{"event": "cooldown", "ticker": "ELY", "age_min": 21.4, "ts": 1797653676.6981158}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 215, "focus": false, "ts": 1797653676.6984556}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": 0.0, "n": 194, "focus": false, "ts": 1797653676.6987686}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.68, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797653676.698912}
+{"event": "skip-focus-long", "ticker": "ELON-POSTS", "z": 2.08, "ts": 1797654000.1178455}
+{"event": "scan", "ticker": "PKMN-RWA", "z": 0.9, "n": 289, "focus": false, "ts": 1797654008.7056186}
+{"event": "cooldown", "ticker": "ELY", "age_min": 27.0, "ts": 1797654008.7058349}
+{"event": "scan", "ticker": "HORMUZ-TRANSITS", "z": 0.0, "n": 216, "focus": false, "ts": 1797654017.9523954}
+{"event": "scan", "ticker": "MANDEB-TRANSITS", "z": -0.01, "n": 195, "focus": false, "ts": 1797654026.4662075}
+{"event": "no-entry", "regime": "NEUTRAL", "score": 0.68, "balance": 23.889651, "focus": ["ELON-POSTS"], "ts": 1797654026.4664772}
